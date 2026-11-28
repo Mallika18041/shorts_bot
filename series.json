@@ -1,129 +1,88 @@
 {
  "active": {
-  "id": "vali-vadha-rama-and-sugriva-alliance-11252035",
+  "id": "rama-setu-construction-11281909",
   "niche": "ramayana",
-  "topic": "Vali Vadha - Rama and Sugriva Alliance",
-  "title": "రాముడు - సుగ్రీవుల మైత్రి మరియు వాలి వధ కథ",
-  "description": "త్రేతాయుగంలో కిష్కింధ ప్రాంతంలో జరిగిన అద్భుత ఘట్టం.\nరాముని ధర్మరక్షణ మరియు సుగ్రీవుని మైత్రి కథ.",
+  "topic": "Rama Setu Construction",
+  "title": "సముద్రంపై వారధి - రామసేతు నిర్మాణ గాథ",
+  "description": "త్రేతాయుగంలో దక్షిణ సముద్ర తీరంలో జరిగిన మహాద్భుత ఘట్టం.\nరాముని ఆజ్ఞతో వానర సేన నిర్మించిన రామసేతు కథ.",
   "tags": [
    "Ramayana",
-   "ValiVadha",
-   "RamaSugriva",
-   "TeluguStories",
-   "Mythology",
-   "RamayanamInTelugu",
-   "Kishkindha",
-   "TeluguShorts"
+   "Rama Setu",
+   "Lord Rama",
+   "Hanuman",
+   "Telugu Ramayana",
+   "Vanara Sena",
+   "Nala Neela",
+   "Epic Stories"
   ],
   "total": 3,
-  "next_part": 4,
+  "next_part": 2,
   "parts": [
    {
-    "title": "భాగం 1: రాముడు-సుగ్రీవుల మైత్రి",
-    "summary": "Rama and Lakshmana reach Kishkindha searching for Sita and meet Sugriva through Hanuman. Sugriva shares how his brother Vali wrongfully exiled him and took his wife. Rama promises to punish Vali, while Sugriva pledges his monkey army to find Sita. Sugriva challenges Vali to a duel, but because the brothers look identical, Rama cannot shoot his arrow. Sugriva retreats injured and confused, until Rama explains the reason and places a flower garland around Sugriva's neck for identification before sending him back to challenge Vali once more."
+    "title": "సముద్రుడిపై రాముని అగ్రహం",
+    "summary": "Rama and the vast Vanara army reach the southern ocean coast to cross over to Lanka. Rama sits in deep penance on Darbha grass for three days, respectfully asking Ocean God Samudra Deva to grant a safe passage. However, Samudra Deva does not appear. Angered by this lack of response, Lord Rama picks up his divine Brahmastra arrow to dry up the entire ocean, causing massive storms and panic among marine life, until a shining figure emerges from the waters."
    },
    {
-    "title": "భాగం 2: వాలి మరియు సుగ్రీవుల మహా యుద్ధం",
-    "summary": "Wearing the garland, Sugriva roars outside Kishkindha to challenge Vali again. Vali's wife Tara warns him that Rama has befriended Sugriva, but Vali proudly ignores her advice and rushes into battle. A fierce wrestling fight ensues between Vali and Sugriva. As Sugriva begins to lose his strength against Vali's immense power, Rama stands hidden behind a tree, draws his bow, and shoots a deadly arrow into Vali's chest, dropping the mighty king to the ground."
+    "title": "నల-నీలుల సేతు నిర్మాణం",
+    "summary": "Samudra Deva appears with folded hands, apologizes to Rama, and suggests that Nala, the son of divine architect Vishwakarma, possesses the skill to build a bridge over the sea. He promises that the ocean currents will support the rocks laid by Nala. The Vanara army zealously begins pulling up giant trees, boulders, and mountains, throwing them into the deep sea, but as they reach halfway, unexpected deep-sea currents threaten to collapse the structure."
    },
    {
-    "title": "భాగం 3: వాలి మోక్షం మరియు ధర్మ రహస్యం",
-    "summary": "As Vali lies wounded on the ground, he questions Rama's righteousness for striking him from concealment. Rama peacefully explains the code of Dharma: Vali violated moral law by usurping his younger brother's wife, and Rama executed justice as an agent of King Bharata. Realizing his error and recognizing Rama's divinity, Vali asks for forgiveness, entrusts his son Angada and kingdom to Sugriva and Rama, and passes away peacefully attaining liberation."
+    "title": "లంక వైపు అడుగులు",
+    "summary": "Under the engineering leadership of Nala and Neela, and with Hanuman's unwavering devotion, the Vanaras systematically anchor the stones, completing the incredible hundred-yojana bridge in just five days. Lord Rama, Lakshmana, Sugriva, and the entire army cross the ocean safely over Rama Setu, establishing their camp at Mount Suvela on the shores of Lanka to launch the divine war against Ravana."
    }
   ],
   "made": {
    "1": {
     "lines": [
-     "తన భార్యను కాపాడుకోవడానికి రాముడు ఒక వానరుడితో ఎందుకు చేతులు కలిపాడు?",
-     "సీతమ్మను వెతుకుతూ రాముడు, లక్ష్మణుడు కిష్కింధ అడవులకు చేరుకున్నారు.",
-     "అక్కడ హనుమంతుని ద్వారా సుగ్రీవుడిని కలిసి తన బాధను పంచుకున్నారు.",
-     "నా అన్న వాలి నన్ను తరిమేసి నా భార్యను లాక్కున్నాడు.",
-     "అధర్మాన్ని నశింపజేసి నీ రాజ్యాన్ని నీకు మళ్ళీ ఇప్పిస్తాను సుగ్రీవా.",
-     "మాటకు కట్టుబడి సుగ్రీవుడు వాలితో ఘోర యుద్దానికి సిద్ధమయ్యాడు.",
-     "ఇద్దరు అన్నదమ్ములు ఒకేలా ఉండటంతో రాముడు బాణం వేయలేకపోయాడు.",
-     "నన్ను కాపాడకుండా ఎందుకు మౌనంగా ఉండిపోయావు రామా?",
-     "ఈ పూలమాల వేసుకొని వెళ్ళు, ఈసారి వాలిని నేనే అంతం చేస్తాను.",
-     "మరి పూలమాలతో వెళ్ళిన సుగ్రీవుడు వాలిని ఓడించగలిగాడా? భాగం 2 కోసం ఫాలో అవ్వండి!"
-    ]
-   },
-   "2": {
-    "lines": [
-     "పూలమాలతో సుగ్రీవుడు మళ్ళీ వాలిని యుద్ధానికి ఆహ్వానించాడు.",
-     "నా ముందర నిలబడే ధైర్యం ఈ సుగ్రీవుడికి ఎలా వచ్చింది?",
-     "నాథా వెళ్ళకండి, శ్రీరాముడు సుగ్రీవుడికి తోడుగా ఉన్నాడని విన్నాను!",
-     "రాముడు ధర్మాత్ముడు, చాటునుండి బాణం వేసే అల్పుడు కాడు!",
-     "గర్వంతో వాలి బయటకు వచ్చి సుగ్రీవుడిపై విరుచుకుపడ్డాడు.",
-     "ఇద్దరి మధ్య భయంకరమైన మల్లయుద్ధం మొదలైంది.",
-     "వాలి మహా శక్తి ముందు సుగ్రీవుడు దెబ్బతిని బలహీనపడిపోతున్నాడు.",
-     "చెట్టు వెనుక దాగి ఉన్న రాముడు తన కోదండాన్ని ఎక్కుపెట్టాడు.",
-     "క్షణాల్లో వాలి గుండెల్లోకి రాముడి బాణం దూసుకుపోయింది.",
-     "మహా వీరుడైన వాలి ఒక్కసారిగా నేలకూలిపోయాడు.",
-     "నేలకూలిన వాలి రాముడిని ఏమి ప్రశ్నించాడు? భాగం 3 కోసం ఫాలో అవ్వండి!"
-    ]
-   },
-   "3": {
-    "lines": [
-     "రాముడి బాణానికి నేలకూలిన వాలి, కోపంతో రాముడిని ప్రశ్నించాడు.",
-     "ధర్మాత్ముడవైన నువ్వు చాటునుండి బాణం వేయడం ఏ విధంగా ధర్మం?",
-     "రాముడు శాంతంగా వాలికి ధర్మ రహస్యాన్ని స్పష్టంగా వివరించాడు.",
-     "తమ్ముడి భార్యను చెరపట్టిన నీవు తీవ్రమైన అధర్మానికి ఒడిగట్టావు.",
-     "భరతుని ప్రతినిధిగా ధర్మాన్ని కాపాడటానికే ఈ శిక్ష విధించాను.",
-     "రామా, నా తప్పు తెలుసుకున్నాను, నా కుమారుడు అంగదుడిని కాపాడు!",
-     "శ్రీరాముడి దివ్య రూపాన్ని చూస్తూ వాలి ప్రశాంతంగా మోక్షం పొందాడు.",
-     "సుగ్రీవుడికి కిష్కింధ రాజ్యాభిషేకం జరిగి ధర్మం పునఃప్రతిష్ఠించబడింది.",
-     "సీతాదేవి అన్వేషణకు వానర సైన్యం రాముడికి తోడుగా నిలిచింది.",
-     "మన ఛానెల్‌లో తదుపరి మహాగాథ చూడటానికి ఇప్పుడే సబ్‌స్క్రైబ్ చేయండి!"
+     "సముద్రాన్ని ఎండబెట్టడానికి శ్రీరాముడు బ్రహ్మాస్త్రాన్ని ఎందుకు సంధించాడు?",
+     "లంకను చేరుకోవడానికి వానర సైన్యంతో రాముడు దక్షిణ తీరానికి చేరుకున్నాడు.",
+     "దారి ఇవ్వమని కోరుతూ రాముడు మూడు రోజులు దర్భాసనంపై తపస్సు చేశాడు.",
+     "నేను మూడు రోజులుగా వినయంగా దారి కోసం వేడుకుంటున్నాను.",
+     "నా శాంతాన్ని సముద్రుడు నా బలహీనతగా భావించాడు.",
+     "లక్ష్మణా, నా ధనుస్సు తే, ఈ సముద్రాన్ని ఆవిరి చేస్తాను!",
+     "రాముడు బ్రహ్మాస్త్రాన్ని సంధించగానే ఆకాశంలో భయంకరమైన పిడుగులు పడ్డాయి.",
+     "సముద్రంలో అలలు విలయతాండవం చేశాయి, జలచరాలు భయంతో వణికిపోయాయి.",
+     "అప్పుడే నీటి అడుగున ఒక దివ్యమైన తేజస్సు ఉద్భవించింది.",
+     "సముద్రుడు రాముడి కోపాన్ని ఎలా శాంతింపజేశాడో చూడటానికి పార్ట్ 2 కోసం ఫాలో అవ్వండి!"
     ]
    }
   },
   "bible": {
-   "era_look": "Set in mythological Treta Yuga India amidst the rugged granite boulders and wild forests of Kishkindha under intense golden daylight, with earthy bronze and jungle-green tones, dramatic natural lighting, and a heroic epic atmosphere.",
+   "era_look": "Ancient Treta Yuga era on the rugged southern sea coast of India, featuring dramatic sea cliffs, churning dark indigo ocean waters, fiery storm clouds, and epic cinematic golden lighting.",
    "characters": [
     {
      "id": "c1",
-     "name": "Rama",
-     "role": "Prince of Ayodhya on a quest to rescue his wife",
-     "age": "25",
+     "name": "Lord Rama",
+     "role": "Prince of Ayodhya and righteous avatar seeking to rescue Sita",
+     "age": "30",
      "gender": "male",
-     "personality": "righteous, calm, resolute, compassionate",
-     "voice": "deep, authoritative, serene, smooth",
-     "look": "A tall serene prince with soft blue skin, almond-shaped dark eyes, a neat topknot of dark black hair, wearing yellow silk bark-cloth attire, golden wrist armlets, and carrying a wooden bow."
+     "personality": "noble, serene yet fiercely powerful when provoked",
+     "voice": "deep, calm, commanding and resonant",
+     "look": "A 30-year-old warrior prince with smooth dusky blue skin, sharp regal jawline, serene dark lotus-shaped eyes, long black hair tied in an ascetic topknot, wearing a yellow-ochre bark-cloth lower garment, sacred thread across his chest, and simple carved wooden bead ornaments."
     },
     {
      "id": "c2",
-     "name": "Sugriva",
-     "role": "Exiled Vanara prince seeking help to reclaim his kingdom",
-     "age": "30",
+     "name": "Lakshmana",
+     "role": "Devoted younger brother and fierce warrior",
+     "age": "28",
      "gender": "male",
-     "personality": "emotional, vulnerable, loyal, desperate",
-     "voice": "raspy, emotional, urgent, earnest",
-     "look": "A powerful Vanara warrior with golden-brown fur, sharp amber eyes, broad shoulders, wearing a dark red waist cloth and a simple copper chest guard."
+     "personality": "loyal, quick-tempered, protective",
+     "voice": "intense, crisp, loyal tone",
+     "look": "A 28-year-old warrior with fair golden skin, intense dark eyes, determined jaw, black hair pulled back tightly into a topknot, wearing a copper-tan bark-cloth lower garment, brown leather forearm wraps, and a sacred thread."
     },
     {
      "id": "c3",
      "name": "Hanuman",
-     "role": "Devoted Vanara minister and diplomat",
-     "age": "24",
+     "role": "Mighty Vanara general and ultimate devotee of Rama",
+     "age": "35",
      "gender": "male",
-     "personality": "wise, humble, brave, observant",
-     "voice": "warm, respectful, clear, reverent",
-     "look": "A noble Vanara with light copper fur, radiant intelligent brown eyes, wearing a simple white lower garment and sacred rudraksha bead neckpiece."
-    },
-    {
-     "id": "c4",
-     "name": "Vali",
-     "role": "Mighty king of Kishkindha and older brother of Sugriva",
-     "age": "32",
-     "gender": "male",
-     "personality": "ferocious, proud, formidable, dominant",
-     "voice": "booming, fierce, arrogant, heavy",
-     "look": "A massive Vanara king with thick dark-golden fur, fierce fiery eyes, wearing a heavy carved golden chest plate and a bright crimson waist sash."
+     "personality": "devoted, fearless, humble",
+     "voice": "warm, powerful, respectful",
+     "look": "A powerful Vanara warrior with golden-brown fur, broad athletic shoulders, intelligent glowing amber eyes, wearing a vibrant crimson loincloth with gold trim, gold armlets on broad upper arms, and sacred rudraksha garlands."
     }
    ]
   },
-  "portraits": {
-   "c1": "series/vali-vadha-rama-and-sugriva-alliance-11252035/char_c1.jpg"
-  }
+  "portraits": {}
  },
- "count": 17
+ "count": 18
 }

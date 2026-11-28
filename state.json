@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 66,
+ "next_id": 67,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -1498,6 +1498,30 @@
     "total": 3
    },
    "run_id": "46061054360"
+  },
+  "66": {
+   "status": "upload_pending",
+   "topic": "Rama Setu Construction",
+   "data": {
+    "title": "సముద్రంపై వారధి - రామసేతు నిర్మాణ గాథ | పార్ట్ 1/3",
+    "description": "త్రేతాయుగంలో దక్షిణ సముద్ర తీరంలో జరిగిన మహాద్భుత ఘట్టం.\nరాముని ఆజ్ఞతో వానర సేన నిర్మించిన రామసేతు కథ.\n\nపార్ట్ 1 / 3",
+    "tags": [
+     "Ramayana",
+     "Rama Setu",
+     "Lord Rama",
+     "Hanuman",
+     "Telugu Ramayana",
+     "Vanara Sena",
+     "Nala Neela",
+     "Epic Stories"
+    ]
+   },
+   "series": {
+    "id": "rama-setu-construction-11281909",
+    "part": 1,
+    "total": 3
+   },
+   "run_id": "46178814572"
   }
  }
 }
