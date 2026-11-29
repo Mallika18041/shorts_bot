@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 67,
+ "next_id": 68,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -1522,6 +1522,30 @@
     "total": 3
    },
    "run_id": "46178814572"
+  },
+  "67": {
+   "status": "upload_pending",
+   "topic": "Rama Setu Construction (Part 2)",
+   "data": {
+    "title": "సముద్రంపై వారధి - రామసేతు నిర్మాణ గాథ | పార్ట్ 2/3",
+    "description": "త్రేతాయుగంలో దక్షిణ సముద్ర తీరంలో జరిగిన మహాద్భుత ఘట్టం.\nరాముని ఆజ్ఞతో వానర సేన నిర్మించిన రామసేతు కథ.\n\nపార్ట్ 2 / 3\n\nచిత్రాలు AI ద్వారా రూపొందించబడ్డాయి (AI-generated visuals).\nImages: A new wave.jpg - Pranav Moopanar (CC BY-SA 4.0), Wikimedia Commons; Adams Bridge aerial.jpg - This Image was created by User:PlaneMad.\nIf you are using th (CC BY-SA 2.5), Wikimedia Commons; Dhanushkodi Beach 2a.jpg - Rangan Datta Wiki (CC BY-SA 4.0), Wikimedia Commons; Dhanushkodi church ruin.jpg - Thachan.makan (CC BY-SA 3.0), Wikimedia Commons; Hovercraft Dhanushkodi.jpg - APN (CC BY-SA 4.0), Wikimedia Commons; PambanBridge&IndianRailways.jpg - Tracy Hunter (CC BY 2.0), Wikimedia Commons; Ramanathaswamy Temple Shore 02.jpg - M.Mutta (CC BY-SA 3.0), Wikimedia Commons; Sea shells on top of a c",
+    "tags": [
+     "Ramayana",
+     "Rama Setu",
+     "Lord Rama",
+     "Hanuman",
+     "Telugu Ramayana",
+     "Vanara Sena",
+     "Nala Neela",
+     "Epic Stories"
+    ]
+   },
+   "series": {
+    "id": "rama-setu-construction-11281909",
+    "part": 2,
+    "total": 3
+   },
+   "run_id": "46300933434"
   }
  }
 }
