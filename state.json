@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 68,
+ "next_id": 69,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -1546,6 +1546,30 @@
     "total": 3
    },
    "run_id": "46300933434"
+  },
+  "68": {
+   "status": "upload_pending",
+   "topic": "Rama Setu Construction (Part 3)",
+   "data": {
+    "title": "సముద్రంపై వారధి - రామసేతు నిర్మాణ గాథ | పార్ట్ 3/3",
+    "description": "త్రేతాయుగంలో దక్షిణ సముద్ర తీరంలో జరిగిన మహాద్భుత ఘట్టం.\nరాముని ఆజ్ఞతో వానర సేన నిర్మించిన రామసేతు కథ.\n\nపార్ట్ 3 / 3\n\nచిత్రాలు AI ద్వారా రూపొందించబడ్డాయి (AI-generated visuals).\nImages: Adams Bridge aerial.jpg - This Image was created by User:PlaneMad.\nIf you are using th (CC BY-SA 2.5), Wikimedia Commons",
+    "tags": [
+     "Ramayana",
+     "Rama Setu",
+     "Lord Rama",
+     "Hanuman",
+     "Telugu Ramayana",
+     "Vanara Sena",
+     "Nala Neela",
+     "Epic Stories"
+    ]
+   },
+   "series": {
+    "id": "rama-setu-construction-11281909",
+    "part": 3,
+    "total": 3
+   },
+   "run_id": "46542986975"
   }
  }
 }
