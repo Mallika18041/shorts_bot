@@ -1,120 +1,88 @@
 {
  "active": {
-  "id": "rama-setu-construction-11281909",
+  "id": "hanuman-lanka-dahanam-12020912",
   "niche": "ramayana",
-  "topic": "Rama Setu Construction",
-  "title": "సముద్రంపై వారధి - రామసేతు నిర్మాణ గాథ",
-  "description": "త్రేతాయుగంలో దక్షిణ సముద్ర తీరంలో జరిగిన మహాద్భుత ఘట్టం.\nరాముని ఆజ్ఞతో వానర సేన నిర్మించిన రామసేతు కథ.",
+  "topic": "Hanuman Lanka Dahanam",
+  "title": "హనుమంతుని లంకా దహనం: రావణుడికి మొదటి హెచ్చరిక",
+  "description": "త్రేతాయుగంలో లంకానగరంలో జరిగిన అద్భుత ఘట్టం.\nశ్రీరాముని దూతగా వెళ్లి లంకను దహించిన హనుమంతుని శౌర్యగాథ.",
   "tags": [
-   "Ramayana",
-   "Rama Setu",
-   "Lord Rama",
-   "Hanuman",
-   "Telugu Ramayana",
-   "Vanara Sena",
-   "Nala Neela",
-   "Epic Stories"
+   "#Ramayana",
+   "#Hanuman",
+   "#LankaDahanam",
+   "#TeluguStories",
+   "#Devotional",
+   "#SriRama",
+   "#HinduEpics",
+   "#TeluguShorts"
   ],
   "total": 3,
-  "next_part": 4,
+  "next_part": 2,
   "parts": [
    {
-    "title": "సముద్రుడిపై రాముని అగ్రహం",
-    "summary": "Rama and the vast Vanara army reach the southern ocean coast to cross over to Lanka. Rama sits in deep penance on Darbha grass for three days, respectfully asking Ocean God Samudra Deva to grant a safe passage. However, Samudra Deva does not appear. Angered by this lack of response, Lord Rama picks up his divine Brahmastra arrow to dry up the entire ocean, causing massive storms and panic among marine life, until a shining figure emerges from the waters."
+    "title": "అశోకవనంలో సీతమ్మ దర్శనం",
+    "summary": "Hanuman sneaks into Lanka at night, searching everywhere for Sita. He finally locates her under the Simsapam tree in Asokavana, weeping and surrounded by demonesses. He approaches her respectfully and presents Rama's signet ring (Anguleeyakam), giving her immense relief and hope."
    },
    {
-    "title": "నల-నీలుల సేతు నిర్మాణం",
-    "summary": "Samudra Deva appears with folded hands, apologizes to Rama, and suggests that Nala, the son of divine architect Vishwakarma, possesses the skill to build a bridge over the sea. He promises that the ocean currents will support the rocks laid by Nala. The Vanara army zealously begins pulling up giant trees, boulders, and mountains, throwing them into the deep sea, but as they reach halfway, unexpected deep-sea currents threaten to collapse the structure."
+    "title": "రావణుడి సభలో హనుమంతుడు",
+    "summary": "To assess the enemy's strength, Hanuman destroys the royal garden of Ravana and defeats the demons sent to capture him. Finally, Indrajit captures him using the Brahmastra. Hanuman is brought before Ravana's court, where he boldly warns Ravana to return Sita. Enraged, Ravana orders his demons to wrap cloth around Hanuman's tail and set it on fire."
    },
    {
-    "title": "లంక వైపు అడుగులు",
-    "summary": "Under the engineering leadership of Nala and Neela, and with Hanuman's unwavering devotion, the Vanaras systematically anchor the stones, completing the incredible hundred-yojana bridge in just five days. Lord Rama, Lakshmana, Sugriva, and the entire army cross the ocean safely over Rama Setu, establishing their camp at Mount Suvela on the shores of Lanka to launch the divine war against Ravana."
+    "title": "లంకా దహనం మరియు తిరుగుప్రయాణం",
+    "summary": "As his tail burns, Hanuman expands his size, breaks free from his bonds, and leaps from mansion to mansion, setting all of Lanka ablaze. After reassuring Sita once more, he leaps back across the ocean and delivers Sita's jewel (Chudamani) to Lord Rama, delivering the glad tidings that Sita has been found."
    }
   ],
   "made": {
    "1": {
     "lines": [
-     "సముద్రాన్ని ఎండబెట్టడానికి శ్రీరాముడు బ్రహ్మాస్త్రాన్ని ఎందుకు సంధించాడు?",
-     "లంకను చేరుకోవడానికి వానర సైన్యంతో రాముడు దక్షిణ తీరానికి చేరుకున్నాడు.",
-     "దారి ఇవ్వమని కోరుతూ రాముడు మూడు రోజులు దర్భాసనంపై తపస్సు చేశాడు.",
-     "నేను మూడు రోజులుగా వినయంగా దారి కోసం వేడుకుంటున్నాను.",
-     "నా శాంతాన్ని సముద్రుడు నా బలహీనతగా భావించాడు.",
-     "లక్ష్మణా, నా ధనుస్సు తే, ఈ సముద్రాన్ని ఆవిరి చేస్తాను!",
-     "రాముడు బ్రహ్మాస్త్రాన్ని సంధించగానే ఆకాశంలో భయంకరమైన పిడుగులు పడ్డాయి.",
-     "సముద్రంలో అలలు విలయతాండవం చేశాయి, జలచరాలు భయంతో వణికిపోయాయి.",
-     "అప్పుడే నీటి అడుగున ఒక దివ్యమైన తేజస్సు ఉద్భవించింది.",
-     "సముద్రుడు రాముడి కోపాన్ని ఎలా శాంతింపజేశాడో చూడటానికి పార్ట్ 2 కోసం ఫాలో అవ్వండి!"
-    ]
-   },
-   "2": {
-    "lines": [
-     "రాముడి బ్రహ్మాస్త్రానికి భయపడి సముద్రుడు ప్రత్యక్షమయ్యాడు.",
-     "రామా, నన్ను క్షమించు, నీ దివ్య శక్తిని నేను గుర్తించలేకపోయాను.",
-     "విశ్వకర్మ పుత్రుడైన నలుడికి ఈ సముద్రంపై వారధి కట్టే నైపుణ్యం ఉంది.",
-     "నలుడు వేసే రాళ్ళను నేను మునగకుండా నీటిపై నిలుపుతాను.",
-     "సముద్రుడి మాటలతో వానర సైన్యంలో కొండంత ఉత్సాహం నిండింది.",
-     "జై శ్రీరామ్ అని నినదిస్తూ వానరులు పెద్ద పర్వతాలను మోసుకొచ్చారు.",
-     "నల-నీలుల నాయకత్వంలో సేతు నిర్మాణం వేగంగా సాగింది.",
-     "రాళ్ళను సముద్రంలో వేస్తూ వారధి సగం దూరం పూర్తయింది.",
-     "కానీ అకస్మాత్తుగా సముద్రపు అడుగున విలయకరమైన జలప్రవాహాలు ప్రారంభమయ్యాయి.",
-     "ఆ రాకాసి అలల దాడికి నిర్మాణం కూలిపోయే ప్రమాదం వచ్చింది!",
-     "వానరులు ఈ అడ్డంకిని దాటి వారధిని ఎలా పూర్తిచేశారో చూడటానికి పార్ట్ 3 ఫాలో అవ్వండి!"
-    ]
-   },
-   "3": {
-    "lines": [
-     "సముద్రపు విలయకర ప్రవాహాలు వారధిని కూల్చేలా ముంచెత్తాయి.",
-     "రాళ్ళను తీగలతో బంధించి పునాదిని దృఢంగా నిలపండి!",
-     "శ్రీరామ నామ స్మరణతో ప్రతీ రాయి నీటిపై నిలుస్తుంది!",
-     "నల-నీలుల నైపుణ్యం, హనుమంతుడి అపార భక్తి వారధిని గెలిపించాయి.",
-     "ఐదు రోజుల్లోనే వంద యోజనాల ప్రసిద్ధ రామసేతు నిర్మాణం పూర్తయింది.",
-     "ఈ అద్భుత వారధి ధర్మానికి, మీ భక్తికి నిదర్శనం!",
-     "రాముడు, లక్ష్మణుడు, సుగ్రీవుడు మరియు వానరులు వారధి దాటారు.",
-     "వానర సైన్యం లంక తీరంలోని సువేల పర్వతం చేరుకుంది.",
-     "రావణాసురుడిపై మహా ధర్మ యుద్ధానికి రాముని సైన్యం సిద్ధమైంది.",
-     "తదుపరి రామాయణ అద్భుత ఘట్టాల కోసం ఛానెల్‌ని సబ్‌స్క్రైబ్ చేయండి!"
+     "చీకటి పడిన లంక నగరంలో ఒక అద్భుతం జరగబోతోంది.",
+     "హనుమంతుడు రహస్యంగా లంకలోకి ప్రవేశించి సీతమ్మ కోసం వెతికాడు.",
+     "అర్ధరాత్రి వేళ అశోకవనంలో ఒక చెట్టు కింద సీతమ్మ కనిపించింది.",
+     "రాక్షసి మూకల మధ్య ఆమె శ్రీరాముడిని తలుచుకుంటూ ఏడుస్తోంది.",
+     "అమ్మా భయపడవద్దు, నేను శ్రీరాముడి దూతను, హనుమంతుడిని.",
+     "శ్రీరాములవారు క్షేమంగా ఉన్నారు, ఇదిగో ఆయన ఇచ్చిన ముద్రిక!",
+     "ఈ ఉంగరాన్ని చూసి సీతమ్మ కళ్లలో ఆనందబాష్పాలు సుడులు తిరిగాయి.",
+     "నా రాముడు నన్ను మర్చిపోలేదు, నా నమ్మకం గెలిచింది!",
+     "సీతమ్మకు ధైర్యం చెప్పిన హనుమంతుడు తర్వాత ఏం చేశాడు?",
+     "లంకలో అలజడి సృష్టించిన ఆ దృశ్యం కోసం Part 2 ని ఫాలో అవ్వండి!"
     ]
    }
   },
   "bible": {
-   "era_look": "Ancient Treta Yuga era on the rugged southern sea coast of India, featuring dramatic sea cliffs, churning dark indigo ocean waters, fiery storm clouds, and epic cinematic golden lighting.",
+   "era_look": "Set in ancient epic Lanka during Treta Yuga, featuring monumental Dravidian stone architecture with gold-embellished spires, illuminated by silvery moonlight and warm flickering torchfire against a rich palette of midnight blues, deep saffron, and shimmering gold.",
    "characters": [
     {
      "id": "c1",
-     "name": "Lord Rama",
-     "role": "Prince of Ayodhya and righteous avatar seeking to rescue Sita",
+     "name": "Hanuman",
+     "role": "Devoted Vanara messenger and warrior",
      "age": "30",
      "gender": "male",
-     "personality": "noble, serene yet fiercely powerful when provoked",
-     "voice": "deep, calm, commanding and resonant",
-     "look": "A 30-year-old warrior prince with smooth dusky blue skin, sharp regal jawline, serene dark lotus-shaped eyes, long black hair tied in an ascetic topknot, wearing a yellow-ochre bark-cloth lower garment, sacred thread across his chest, and simple carved wooden bead ornaments."
+     "personality": "Humble, brave, fiercely loyal, intelligent",
+     "voice": "Deep, resonant, respectful, and comforting",
+     "look": "A muscular Vanara warrior with golden-brown fur, radiant warm brown eyes, short neat hair, wearing a vibrant saffron waist-cloth, sacred rudraksha wooden beads around his neck, and simple gold armlets."
     },
     {
      "id": "c2",
-     "name": "Lakshmana",
-     "role": "Devoted younger brother and fierce warrior",
+     "name": "Sita",
+     "role": "Captive princess of Ayodhya and devoted wife of Rama",
      "age": "28",
-     "gender": "male",
-     "personality": "loyal, quick-tempered, protective",
-     "voice": "intense, crisp, loyal tone",
-     "look": "A 28-year-old warrior with fair golden skin, intense dark eyes, determined jaw, black hair pulled back tightly into a topknot, wearing a copper-tan bark-cloth lower garment, brown leather forearm wraps, and a sacred thread."
+     "gender": "female",
+     "personality": "Pious, resilient, graceful, sorrowful yet strong",
+     "voice": "Soft, melodious, emotional, and filled with hope",
+     "look": "A serene princess with an oval face, fair golden-olive skin, long dark wavy hair flowing loosely, wearing a muted yellow silk saree with fine gold borders and understated silver jewelry."
     },
     {
      "id": "c3",
-     "name": "Hanuman",
-     "role": "Mighty Vanara general and ultimate devotee of Rama",
-     "age": "35",
+     "name": "Ravana",
+     "role": "The formidable demon king of Lanka",
+     "age": "50",
      "gender": "male",
-     "personality": "devoted, fearless, humble",
-     "voice": "warm, powerful, respectful",
-     "look": "A powerful Vanara warrior with golden-brown fur, broad athletic shoulders, intelligent glowing amber eyes, wearing a vibrant crimson loincloth with gold trim, gold armlets on broad upper arms, and sacred rudraksha garlands."
+     "personality": "Arrogant, powerful, commanding",
+     "voice": "Thunderous, harsh, and authoritative",
+     "look": "An imposing tall king with dark dusky skin, sharp commanding features, a thick black beard, wearing a towering golden jeweled crown, blood-red silk robes, and heavy gold shoulder armor."
     }
    ]
   },
-  "portraits": {
-   "c1": "series/rama-setu-construction-11281909/char_c1.jpg",
-   "c2": "series/rama-setu-construction-11281909/char_c2.jpg"
-  }
+  "portraits": {}
  },
- "count": 18
+ "count": 19
 }
