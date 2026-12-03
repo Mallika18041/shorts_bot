@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 70,
+ "next_id": 71,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -1594,6 +1594,30 @@
     "total": 3
    },
    "run_id": "46848371044"
+  },
+  "70": {
+   "status": "upload_pending",
+   "topic": "Hanuman Lanka Dahanam (Part 2)",
+   "data": {
+    "title": "హనుమంతుని లంకా దహనం: రావణుడికి మొదటి హెచ్చరిక | పార్ట్ 2/3",
+    "description": "త్రేతాయుగంలో లంకానగరంలో జరిగిన అద్భుత ఘట్టం.\nశ్రీరాముని దూతగా వెళ్లి లంకను దహించిన హనుమంతుని శౌర్యగాథ.\n\nపార్ట్ 2 / 3\n\nచిత్రాలు AI ద్వారా రూపొందించబడ్డాయి (AI-generated visuals).\nImages: Golden road.jpg - H.alhajji (CC BY-SA 4.0), Wikimedia Commons; Indian Nuthatch the acrobat of ancient trees 04.jpg - Shiv's fotografia (CC BY-SA 4.0), Wikimedia Commons; Palace in Prato by the university.jpg - Massimilianogalardi (CC BY-SA 3.0), Wikimedia Commons; Seetha Amman Temple Seetha Eliya.jpg - Buddhika Mawella (CC BY-SA 3.0), Wikimedia Commons; Thanjavur Architecture.jpg - Abilesh Kannah (CC BY-SA 4.0), Wikimedia Commons",
+    "tags": [
+     "#Ramayana",
+     "#Hanuman",
+     "#LankaDahanam",
+     "#TeluguStories",
+     "#Devotional",
+     "#SriRama",
+     "#HinduEpics",
+     "#TeluguShorts"
+    ]
+   },
+   "series": {
+    "id": "hanuman-lanka-dahanam-12020912",
+    "part": 2,
+    "total": 3
+   },
+   "run_id": "47117574858"
   }
  }
 }
