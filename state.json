@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 72,
+ "next_id": 73,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -1642,6 +1642,30 @@
     "total": 3
    },
    "run_id": "47412031364"
+  },
+  "72": {
+   "status": "upload_pending",
+   "topic": "Angada's Peace Mission",
+   "data": {
+    "title": "యుద్ధానికి ముందు అంగదుడి వీర రాయబారం | పార్ట్ 1/3",
+    "description": "త్రేతాయుగంలో లంకానగర సభలో జరిగిన ఒక అద్భుత ఘట్టం.\nయుద్ధాన్ని నివారించడానికి శ్రీరాముడు అంగదుడిని చివరి రాయబారిగా పంపాడు.\n\nపార్ట్ 1 / 3",
+    "tags": [
+     "Ramayana",
+     "Angada",
+     "Ravana",
+     "Rama",
+     "తెలుగు కథలు",
+     "రామాయణం",
+     "Lanka",
+     "Angada Rayabharam"
+    ]
+   },
+   "series": {
+    "id": "angada-s-peace-mission-12051925",
+    "part": 1,
+    "total": 3
+   },
+   "run_id": "47559466055"
   }
  }
 }

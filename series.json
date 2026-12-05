@@ -1,119 +1,89 @@
 {
  "active": {
-  "id": "hanuman-lanka-dahanam-12020912",
+  "id": "angada-s-peace-mission-12051925",
   "niche": "ramayana",
-  "topic": "Hanuman Lanka Dahanam",
-  "title": "హనుమంతుని లంకా దహనం: రావణుడికి మొదటి హెచ్చరిక",
-  "description": "త్రేతాయుగంలో లంకానగరంలో జరిగిన అద్భుత ఘట్టం.\nశ్రీరాముని దూతగా వెళ్లి లంకను దహించిన హనుమంతుని శౌర్యగాథ.",
+  "topic": "Angada's Peace Mission",
+  "title": "యుద్ధానికి ముందు అంగదుడి వీర రాయబారం",
+  "description": "త్రేతాయుగంలో లంకానగర సభలో జరిగిన ఒక అద్భుత ఘట్టం.\nయుద్ధాన్ని నివారించడానికి శ్రీరాముడు అంగదుడిని చివరి రాయబారిగా పంపాడు.",
   "tags": [
-   "#Ramayana",
-   "#Hanuman",
-   "#LankaDahanam",
-   "#TeluguStories",
-   "#Devotional",
-   "#SriRama",
-   "#HinduEpics",
-   "#TeluguShorts"
+   "Ramayana",
+   "Angada",
+   "Ravana",
+   "Rama",
+   "తెలుగు కథలు",
+   "రామాయణం",
+   "Lanka",
+   "Angada Rayabharam"
   ],
   "total": 3,
-  "next_part": 4,
+  "next_part": 2,
   "parts": [
    {
-    "title": "అశోకవనంలో సీతమ్మ దర్శనం",
-    "summary": "Hanuman sneaks into Lanka at night, searching everywhere for Sita. He finally locates her under the Simsapam tree in Asokavana, weeping and surrounded by demonesses. He approaches her respectfully and presents Rama's signet ring (Anguleeyakam), giving her immense relief and hope."
+    "title": "రాముడి దూత అంగదుడు",
+    "summary": "Before declaring full-scale war, Lord Rama decides to give Ravana one last chance for peace to avoid destruction. Rama chooses Vali's brave son, Angada, to go as an official envoy to Lanka. Angada leaps into Lanka and boldly enters Ravana's royal court. He delivers Rama's message clearly: return Sita with respect or face the absolute destruction of Lanka. Enraged by this ultimatum, Ravana orders his demonic guards to capture Angada instantly."
    },
    {
-    "title": "రావణుడి సభలో హనుమంతుడు",
-    "summary": "To assess the enemy's strength, Hanuman destroys the royal garden of Ravana and defeats the demons sent to capture him. Finally, Indrajit captures him using the Brahmastra. Hanuman is brought before Ravana's court, where he boldly warns Ravana to return Sita. Enraged, Ravana orders his demons to wrap cloth around Hanuman's tail and set it on fire."
+    "title": "కదలని అంగదుడి పాదం",
+    "summary": "As Ravana's powerful demon warriors attack, Angada easily tosses them aside. To prove the unmatched strength of Lord Rama's army, Angada firmly plants his foot on the court floor and issues a challenge: if anyone in Ravana's court can move his foot even an inch, Rama will withdraw his army. Mighty Rakshasa generals try with all their strength but fail to move his foot, leaving the entire court stunned as Ravana decides to step down himself."
    },
    {
-    "title": "లంకా దహనం మరియు తిరుగుప్రయాణం",
-    "summary": "As his tail burns, Hanuman expands his size, breaks free from his bonds, and leaps from mansion to mansion, setting all of Lanka ablaze. After reassuring Sita once more, he leaps back across the ocean and delivers Sita's jewel (Chudamani) to Lord Rama, delivering the glad tidings that Sita has been found."
+    "title": "లంకలో అంగదుడి విజయం",
+    "summary": "As King Ravana himself bends down to grab Angada's foot, Angada quickly pulls his leg back. He tells Ravana that instead of touching a messenger's feet, he should fall at the divine feet of Sri Rama to seek forgiveness and save his kingdom. Angada then leaps high out of the palace roof and returns safely to Rama's camp, having humiliated Ravana and confirmed that the final war is now inevitable."
    }
   ],
   "made": {
    "1": {
     "lines": [
-     "చీకటి పడిన లంక నగరంలో ఒక అద్భుతం జరగబోతోంది.",
-     "హనుమంతుడు రహస్యంగా లంకలోకి ప్రవేశించి సీతమ్మ కోసం వెతికాడు.",
-     "అర్ధరాత్రి వేళ అశోకవనంలో ఒక చెట్టు కింద సీతమ్మ కనిపించింది.",
-     "రాక్షసి మూకల మధ్య ఆమె శ్రీరాముడిని తలుచుకుంటూ ఏడుస్తోంది.",
-     "అమ్మా భయపడవద్దు, నేను శ్రీరాముడి దూతను, హనుమంతుడిని.",
-     "శ్రీరాములవారు క్షేమంగా ఉన్నారు, ఇదిగో ఆయన ఇచ్చిన ముద్రిక!",
-     "ఈ ఉంగరాన్ని చూసి సీతమ్మ కళ్లలో ఆనందబాష్పాలు సుడులు తిరిగాయి.",
-     "నా రాముడు నన్ను మర్చిపోలేదు, నా నమ్మకం గెలిచింది!",
-     "సీతమ్మకు ధైర్యం చెప్పిన హనుమంతుడు తర్వాత ఏం చేశాడు?",
-     "లంకలో అలజడి సృష్టించిన ఆ దృశ్యం కోసం Part 2 ని ఫాలో అవ్వండి!"
-    ]
-   },
-   "2": {
-    "lines": [
-     "సీతమ్మకు రాముడి సందేశం ఇచ్చాక, హనుమంతుడు లంక బలాన్ని పరీక్షించాలనుకున్నాడు.",
-     "అశోకవనాన్ని నాశనం చేస్తూ, అడ్డు వచ్చిన రాక్షసులను మట్టికరిపించాడు.",
-     "చివరకు ఇంద్రజిత్తు బ్రహ్మాస్త్రాన్ని ప్రయోగించి హనుమంతుడిని బంధించి రావణుడి సభకు తీసుకువచ్చాడు.",
-     "రావణా! ధర్మాన్ని తెలుసుకో, పరస్త్రీని విడిచిపెట్టి శ్రీరాముడికి శరణు వేడు.",
-     "శ్రీరాముని బాణాల దాడికి నీ లంకా నగరం నాశనం కాకముందే సీతమ్మను అప్పగించు.",
-     "నా సభలోనే నన్ను హెచ్చరిస్తావా? ఈ కోతి తోకకు నిప్పు పెట్టండి!",
-     "రాక్షసులు హనుమంతుడి తోకకు గుడ్డలు చుట్టి నూనె పోసి నిప్పు పెట్టారు.",
-     "తోకకి మంటలు అంటుకున్నా, హనుమంతుడు ఏమాత్రం భయపడకుండా చిరునవ్వు నవ్వాడు.",
-     "రాక్షసులు సంబరాలు చేసుకుంటుంటే, మారుతి లంక నాశనానికి సిద్ధమయ్యాడు.",
-     "తోకకి ఉన్న నిప్పుతో లంక మొత్తం ఎలా కాలిపోయిందో తెలుసుకోవడానికి Part 3 చూడండి!"
-    ]
-   },
-   "3": {
-    "lines": [
-     "రావణుడి రాక్షసులు హనుమంతుడి తోకకి నిప్పు పెట్టి సంబరాలు చేసుకున్నారు.",
-     "మారుతి ఒక్కసారిగా తన శరీరాన్ని పర్వతంలా పెంచి కట్లను తెంచుకున్నాడు.",
-     "లంకలోని భవనాలపైకి దూకుతూ, తోక మంటలతో నగరాన్ని తగలేశాడు.",
-     "అయ్యో! ఈ కోతి లంకా నగరాన్ని నిప్పుల కొలిమిగా మార్చేసింది!",
-     "లంకా దహనం పూర్తి చేసి, హనుమంతుడు మళ్లీ సీతమ్మ వద్దకు వచ్చాడు.",
-     "అమ్మా! త్వరలోనే రాములవారు వచ్చి రాక్షసులను అంతం చేస్తారు, ధైర్యంగా ఉండండి.",
-     "సీతమ్మ ఇచ్చిన చూడామణి తీసుకుని, ఆకాశమార్గంలో సముద్రం దాటి వెళ్లాడు.",
-     "శ్రీరామా! సీతమ్మను చూశాను, ఆమె మీ కోసమే జీవిస్తోంది!",
-     "చూడామణిని కళ్లకద్దుకుని, రాముడు హనుమంతుడిని ఆనందబాష్పాలతో గుండెలకు హత్తుకున్నాడు.",
-     "జై శ్రీరామ్! తదుపరి అద్భుతమైన కథ కోసం మా ఛానెల్‌ని సబ్‌స్క్రైబ్ చేయండి."
+     "యుద్ధం మొదలయ్యే ముందు శ్రీరాముడు లంకకు పంపిన ఆఖరి వార్త ఏంటో తెలుసా?",
+     "వినాశనం తప్పుతుందని, వాలి కుమారుడైన అంగదుడిని శ్రీరాముడు రాయబారిగా ఎంచుకున్నారు.",
+     "మహా వీరుడైన అంగదుడు ఒక్క దూకుడుతో సముద్రాన్ని దాటి లంకలో అడుగుపెట్టాడు.",
+     "రಾವಣుడి రాజసభలోకి నిర్భయంగా నడుచుకుంటూ వెళ్లి, సింహాసనం ముందు నిలబడ్డాడు.",
+     "రావణా, ఇది మా ప్రభువు శ్రీరాముడి ఆఖరి హెచ్చరిక!",
+     "సీతాదేవిని సగౌరవంగా అప్పగించి, శ్రీరాముని శరణు వేడుకో.",
+     "లేకపోతే నీ లంకా నగరం సర్వనాశనం కావడం ఖాయం!",
+     "ఈ మాటలు వినగానే రಾವಣుడికి అహంకారంతో విపరీతమైన కోపం వచ్చింది.",
+     "ఈ కోతిని వెంటనే బంధించి, నా ముందే చంపేయండి!",
+     "రాక్షస భటులు అంగదుడిపైకి దూకారు, కానీ అక్కడ ఏం జరిగింది?",
+     "అంగదుడు వారిని ఎలా ఎదుర్కొన్నాడో తెలుసుకోవడానికి పార్ట్ 2 చూడండి!"
     ]
    }
   },
   "bible": {
-   "era_look": "Set in ancient epic Lanka during Treta Yuga, featuring monumental Dravidian stone architecture with gold-embellished spires, illuminated by silvery moonlight and warm flickering torchfire against a rich palette of midnight blues, deep saffron, and shimmering gold.",
+   "era_look": "Ancient epic Treta Yuga period in mythic India and Lanka, featuring grand golden palaces, Vedic ocean camps, warm sunlight, rich crimson and saffron tones, and heroic cinematic mood.",
    "characters": [
     {
      "id": "c1",
-     "name": "Hanuman",
-     "role": "Devoted Vanara messenger and warrior",
+     "name": "Lord Rama",
+     "role": "Prince of Ayodhya and divine avatar",
      "age": "30",
      "gender": "male",
-     "personality": "Humble, brave, fiercely loyal, intelligent",
-     "voice": "Deep, resonant, respectful, and comforting",
-     "look": "A muscular Vanara warrior with golden-brown fur, radiant warm brown eyes, short neat hair, wearing a vibrant saffron waist-cloth, sacred rudraksha wooden beads around his neck, and simple gold armlets."
+     "personality": "serene, righteous, resolute",
+     "voice": "calm, deep, authoritative",
+     "look": "A majestic warrior prince with dusky blue skin, almond eyes, long black braided hair, wearing a saffron silk dhoti, golden shoulder guards, and a wooden bow across his back."
     },
     {
      "id": "c2",
-     "name": "Sita",
-     "role": "Captive princess of Ayodhya and devoted wife of Rama",
-     "age": "28",
-     "gender": "female",
-     "personality": "Pious, resilient, graceful, sorrowful yet strong",
-     "voice": "Soft, melodious, emotional, and filled with hope",
-     "look": "A serene princess with an oval face, fair golden-olive skin, long dark wavy hair flowing loosely, wearing a muted yellow silk saree with fine gold borders and understated silver jewelry."
+     "name": "Angada",
+     "role": "Vanara prince and brave messenger",
+     "age": "25",
+     "gender": "male",
+     "personality": "fearless, loyal, proud",
+     "voice": "resonant, confident, bold",
+     "look": "A powerful Vanara warrior prince with golden-brown fur, sharp amber eyes, athletic build, wearing a ruby-red silk waistband, ornate gold armlets, and a jewel-encrusted chest pendant."
     },
     {
      "id": "c3",
      "name": "Ravana",
-     "role": "The formidable demon king of Lanka",
+     "role": "Demon king of Lanka",
      "age": "50",
      "gender": "male",
-     "personality": "Arrogant, powerful, commanding",
-     "voice": "Thunderous, harsh, and authoritative",
-     "look": "An imposing tall king with dark dusky skin, sharp commanding features, a thick black beard, wearing a towering golden jeweled crown, blood-red silk robes, and heavy gold shoulder armor."
+     "personality": "arrogant, wrathful, powerful",
+     "voice": "booming, fierce, prideful",
+     "look": "A towering king with bronze skin, fierce dark eyes, a sharp black beard, dressed in deep crimson silk robes embroidered with gold, wearing a towering golden crown."
     }
    ]
   },
-  "portraits": {
-   "c1": "series/hanuman-lanka-dahanam-12020912/char_c1.jpg",
-   "c2": "series/hanuman-lanka-dahanam-12020912/char_c2.jpg"
-  }
+  "portraits": {}
  },
- "count": 19
+ "count": 20
 }
