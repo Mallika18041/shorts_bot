@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 73,
+ "next_id": 74,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -1666,6 +1666,30 @@
     "total": 3
    },
    "run_id": "47559466055"
+  },
+  "73": {
+   "status": "upload_pending",
+   "topic": "Angada's Peace Mission (Part 2)",
+   "data": {
+    "title": "యుద్ధానికి ముందు అంగదుడి వీర రాయబారం | పార్ట్ 2/3",
+    "description": "త్రేతాయుగంలో లంకానగర సభలో జరిగిన ఒక అద్భుత ఘట్టం.\nయుద్ధాన్ని నివారించడానికి శ్రీరాముడు అంగదుడిని చివరి రాయబారిగా పంపాడు.\n\nపార్ట్ 2 / 3\n\nచిత్రాలు AI ద్వారా రూపొందించబడ్డాయి (AI-generated visuals).\nImages: 20160124 Sri Lanka 3734 Polonnaruwa sRGB (25770857885).jpg - Dan Lundberg (CC BY-SA 2.0), Wikimedia Commons; Metcalfe Hall a Grand Colonial Landmark of Kolkata.jpg - Srijitdutta.10 (CC BY-SA 4.0), Wikimedia Commons",
+    "tags": [
+     "Ramayana",
+     "Angada",
+     "Ravana",
+     "Rama",
+     "తెలుగు కథలు",
+     "రామాయణం",
+     "Lanka",
+     "Angada Rayabharam"
+    ]
+   },
+   "series": {
+    "id": "angada-s-peace-mission-12051925",
+    "part": 2,
+    "total": 3
+   },
+   "run_id": "47691254021"
   }
  }
 }
