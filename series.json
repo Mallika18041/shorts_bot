@@ -1,119 +1,80 @@
 {
  "active": {
-  "id": "angada-s-peace-mission-12051925",
+  "id": "kumbhakarna-vadha-12082230",
   "niche": "ramayana",
-  "topic": "Angada's Peace Mission",
-  "title": "యుద్ధానికి ముందు అంగదుడి వీర రాయబారం",
-  "description": "త్రేతాయుగంలో లంకానగర సభలో జరిగిన ఒక అద్భుత ఘట్టం.\nయుద్ధాన్ని నివారించడానికి శ్రీరాముడు అంగదుడిని చివరి రాయబారిగా పంపాడు.",
+  "topic": "Kumbhakarna Vadha",
+  "title": "కుంభకర్ణుని జాగరణ మరియు వీరమరణం",
+  "description": "త్రేతాయుగంలో లంకా సంగ్రామం సమయంలో జరిగిన అద్భుతమైన కథ.\nఅపారమైన శక్తులు ఉన్న కుంభకర్ణుడి వీరమరణం గురించి తెలుసుకోండి.",
   "tags": [
    "Ramayana",
-   "Angada",
-   "Ravana",
-   "Rama",
-   "తెలుగు కథలు",
+   "Kumbhakarna",
+   "Lord Rama",
+   "Telugu Stories",
    "రామాయణం",
-   "Lanka",
-   "Angada Rayabharam"
+   "కుంభకర్ణ వధ",
+   "Lanka War",
+   "Hindu Epics"
   ],
   "total": 3,
-  "next_part": 4,
+  "next_part": 2,
   "parts": [
    {
-    "title": "రాముడి దూత అంగదుడు",
-    "summary": "Before declaring full-scale war, Lord Rama decides to give Ravana one last chance for peace to avoid destruction. Rama chooses Vali's brave son, Angada, to go as an official envoy to Lanka. Angada leaps into Lanka and boldly enters Ravana's royal court. He delivers Rama's message clearly: return Sita with respect or face the absolute destruction of Lanka. Enraged by this ultimatum, Ravana orders his demonic guards to capture Angada instantly."
+    "title": "కుంభకర్ణుడిని నిద్రలేపడం",
+    "summary": "Ravana is shaken by heavy losses in the war against Rama and decides to awaken his colossal brother Kumbhakarna. Demons prepare tons of food, blow conches, play loud drums, and run elephants over him until he finally wakes up. Kumbhakarna warns Ravana that abducting Sita was a grave sin, but out of loyalty to his brother, he prepares to enter the battlefield."
    },
    {
-    "title": "కదలని అంగదుడి పాదం",
-    "summary": "As Ravana's powerful demon warriors attack, Angada easily tosses them aside. To prove the unmatched strength of Lord Rama's army, Angada firmly plants his foot on the court floor and issues a challenge: if anyone in Ravana's court can move his foot even an inch, Rama will withdraw his army. Mighty Rakshasa generals try with all their strength but fail to move his foot, leaving the entire court stunned as Ravana decides to step down himself."
+    "title": "రణరంగంలో రాక్షస వీరుడు",
+    "summary": "Kumbhakarna steps onto the battlefield like a walking mountain, causing immense terror among the Vanara army. He crushes thousands of monkey warriors, swallows many alive, and even captures Sugriva. Sugriva bites Kumbhakarna's nose and ears to break free, but the enraged giant continues his rampage, heading directly toward Lord Rama."
    },
    {
-    "title": "లంకలో అంగదుడి విజయం",
-    "summary": "As King Ravana himself bends down to grab Angada's foot, Angada quickly pulls his leg back. He tells Ravana that instead of touching a messenger's feet, he should fall at the divine feet of Sri Rama to seek forgiveness and save his kingdom. Angada then leaps high out of the palace roof and returns safely to Rama's camp, having humiliated Ravana and confirmed that the final war is now inevitable."
+    "title": "కుంభకర్ణ వధ",
+    "summary": "Lord Rama steps forward to face the formidable demon giant. Using divine celestial weapons, Rama severs Kumbhakarna's arms and legs, yet the titan continues to battle with fierce determination. Finally, Rama unleashes the powerful Aindra arrow, severing Kumbhakarna's head and bringing an end to the mighty warrior while liberating his soul."
    }
   ],
   "made": {
    "1": {
     "lines": [
-     "యుద్ధం మొదలయ్యే ముందు శ్రీరాముడు లంకకు పంపిన ఆఖరి వార్త ఏంటో తెలుసా?",
-     "వినాశనం తప్పుతుందని, వాలి కుమారుడైన అంగదుడిని శ్రీరాముడు రాయబారిగా ఎంచుకున్నారు.",
-     "మహా వీరుడైన అంగదుడు ఒక్క దూకుడుతో సముద్రాన్ని దాటి లంకలో అడుగుపెట్టాడు.",
-     "రಾವಣుడి రాజసభలోకి నిర్భయంగా నడుచుకుంటూ వెళ్లి, సింహాసనం ముందు నిలబడ్డాడు.",
-     "రావణా, ఇది మా ప్రభువు శ్రీరాముడి ఆఖరి హెచ్చరిక!",
-     "సీతాదేవిని సగౌరవంగా అప్పగించి, శ్రీరాముని శరణు వేడుకో.",
-     "లేకపోతే నీ లంకా నగరం సర్వనాశనం కావడం ఖాయం!",
-     "ఈ మాటలు వినగానే రಾವಣుడికి అహంకారంతో విపరీతమైన కోపం వచ్చింది.",
-     "ఈ కోతిని వెంటనే బంధించి, నా ముందే చంపేయండి!",
-     "రాక్షస భటులు అంగదుడిపైకి దూకారు, కానీ అక్కడ ఏం జరిగింది?",
-     "అంగదుడు వారిని ఎలా ఎదుర్కొన్నాడో తెలుసుకోవడానికి పార్ట్ 2 చూడండి!"
-    ]
-   },
-   "2": {
-    "lines": [
-     "లంకలో రాక్షస భటులు అంగదుడిని బంధించడానికి విరుచుకుపడ్డారు.",
-     "కానీ అంగదుడు వారిని సులభంగా విసిరికొట్టి, సభ మధ్యలో దృఢంగా నిలబడ్డాడు.",
-     "రావణా! నీ సైన్యానికి ఉన్న బలం ఇంతేనా?",
-     "ప్రసిద్ధ గాథల ప్రకారం, అంగదుడు నేలపై తన పాదాన్ని బలంగా మోపాడు.",
-     "మీ సభలో ఎవరైనా నా పాదాన్ని ఒక్క అంగుళం కదిలించండి!",
-     "అలా కదిలిస్తే, శ్రీరాముడు యుద్ధం చేయకుండా లంకను వదిలి వెళ్ళిపోతాడు!",
-     "అహంకారంతో రాక్షస యోధులంతా అంగదుడి కాలు పట్టుకుని కదపడానికి చూశారు.",
-     "సర్వశక్తులు ఒడ్డినా, ఆ పాదం కొండలా నిలిచి రవ్వంతైనా కదల్లేదు!",
-     "సభ స్తంభించిపోవడంతో, కోపంతో రగిలిపోతూ రావణుడే స్వయంగా ముందుకు వచ్చాడు!",
-     "రక్కసుల రాజు రక్కస పాదం తాకాడా? తెలుసుకోవడానికి పార్ట్ 3 మిస్ అవ్వకండి!"
-    ]
-   },
-   "3": {
-    "lines": [
-     "రావణుడు స్వయంగా అంగదుడి పాదాన్ని కదపడానికి ముందుకు వచ్చాడు.",
-     "రావణుడు కిందకి వంగగానే, అంగదుడు తన కాలు వెనక్కి తీసుకున్నాడు.",
-     "రావణా! ఒక దూత పాదాలు పట్టుకోవడం నీకు తగునా?",
-     "శరణు కోరాల్సింది నా కాళ్ళపై కాదు, ఆ శ్రీరాముడి దివ్య పాదాలపై!",
-     "సీతాదేవిని గౌరవంగా శ్రీరాముడికి అప్పగించి నీ లంకను కాపాడుకో!",
-     "అలా హెచ్చరించి, అంగదుడు లంక భవనం పైకప్పు చీల్చుకుని ఎగిరిపోయాడు.",
-     "సురక్షితంగా శ్రీరాముడి దగ్గరకు చేరుకుని, వార్తను స్పష్టంగా అందించాడు.",
-     "శాంతి ప్రయత్నం విఫలమవ్వడంతో, ధర్మ యుద్ధం ఇక తప్పనిసరి అయింది!",
-     "తరువాతి రామాయణ ఘట్టాలను చూడటానికి ఇప్పుడే మా ఛానెల్‌ని సబ్‌స్క్రైబ్ చేయండి!"
+     "రామబాణాల దెబ్బకు రావణాసురుడు భయపడి ఒక భయంకరమైన నిర్ణయం తీసుకున్నాడు.",
+     "లంకను రక్షించడానికి ఆరు నెలలుగా నిద్రపోతున్న తమ్ముడు కుంభకర్ణుడిని లేపమన్నాడు.",
+     "రాక్షసులు కొండలంత తిండి తెచ్చి, డప్పులు కొడుతూ ఏనుగులను అతనిపై నడిపించారు.",
+     "చివరకు కుంభకర్ణుడు కళ్ళు తెరిచి, రావణుడితో నిజం చెప్పడం మొదలుపెట్టాడు.",
+     "సీతాదేవిని అపహరించి నువ్వు చాలా పెద్ద తప్పు చేశావు అన్నా!",
+     "శ్రీరాముడు ధర్మాత్ముడు, ఆయనను గెలవడం ఎవరి వల్లా కానే కాదు!",
+     "అయినా నీపై ఉన్న ప్రేమతో, నీకోసం నేను యుద్ధరంగానికి వెళ్తున్నాను!",
+     "అలా ధర్మం తెలిసినా, అన్నపై అభిమానంతో కుంభకర్ణుడు సమరానికి సిద్ధమయ్యాడు.",
+     "ఈ పర్వతకాయుడు రణరంగంలో అడుగుపెడితే వానర సైన్యం ఏమవుతుంది?",
+     "తర్వాతి రోమాంచక భాగం 2 కోసం ఇప్పుడే ఫాలో అవ్వండి!"
     ]
    }
   },
   "bible": {
-   "era_look": "Ancient epic Treta Yuga period in mythic India and Lanka, featuring grand golden palaces, Vedic ocean camps, warm sunlight, rich crimson and saffron tones, and heroic cinematic mood.",
+   "era_look": "Ancient epic Lanka of the Treta Yuga, featuring colossal black stone Dravidian architecture, towering torchlit pillars, dramatic gold and deep crimson color palette, moody shadow lighting, and an aura of tragic grandeur.",
    "characters": [
     {
      "id": "c1",
-     "name": "Lord Rama",
-     "role": "Prince of Ayodhya and divine avatar",
-     "age": "30",
+     "name": "Ravana",
+     "role": "King of Lanka",
+     "age": "50",
      "gender": "male",
-     "personality": "serene, righteous, resolute",
-     "voice": "calm, deep, authoritative",
-     "look": "A majestic warrior prince with dusky blue skin, almond eyes, long black braided hair, wearing a saffron silk dhoti, golden shoulder guards, and a wooden bow across his back."
+     "personality": "arrogant, anxious, proud",
+     "voice": "deep, commanding, grave booming tone",
+     "look": "A 50-year-old majestic king with sharp regal features, rich bronze skin, fierce dark eyes, a groomed black beard, wearing a ornate gold crown set with rubies, crimson silk dhoti, and broad gold armlets."
     },
     {
      "id": "c2",
-     "name": "Angada",
-     "role": "Vanara prince and brave messenger",
-     "age": "25",
+     "name": "Kumbhakarna",
+     "role": "Colossal demon warrior brother",
+     "age": "45",
      "gender": "male",
-     "personality": "fearless, loyal, proud",
-     "voice": "resonant, confident, bold",
-     "look": "A powerful Vanara warrior prince with golden-brown fur, sharp amber eyes, athletic build, wearing a ruby-red silk waistband, ornate gold armlets, and a jewel-encrusted chest pendant."
-    },
-    {
-     "id": "c3",
-     "name": "Ravana",
-     "role": "Demon king of Lanka",
-     "age": "50",
-     "gender": "male",
-     "personality": "arrogant, wrathful, powerful",
-     "voice": "booming, fierce, prideful",
-     "look": "A towering king with bronze skin, fierce dark eyes, a sharp black beard, dressed in deep crimson silk robes embroidered with gold, wearing a towering golden crown."
+     "personality": "loyal, righteous, giant, fearless",
+     "voice": "thunderous yet compassionate deep voice",
+     "look": "A colossal 45-year-old demon titan with broad weathered features, deep copper skin, thick messy black beard, expressive dark eyes, wearing dark purple silk waist cloth, broad brass shoulder guards, and heavy golden hoop earrings."
     }
    ]
   },
   "portraits": {
-   "c1": "series/angada-s-peace-mission-12051925/char_c1.jpg",
-   "c2": "series/angada-s-peace-mission-12051925/char_c2.jpg"
+   "c1": "series/kumbhakarna-vadha-12082230/char_c1.jpg"
   }
  },
- "count": 20
+ "count": 21
 }

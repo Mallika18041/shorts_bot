@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 75,
+ "next_id": 76,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -1714,6 +1714,30 @@
     "total": 3
    },
    "run_id": "47955417289"
+  },
+  "75": {
+   "status": "upload_pending",
+   "topic": "Kumbhakarna Vadha",
+   "data": {
+    "title": "కుంభకర్ణుని జాగరణ మరియు వీరమరణం | పార్ట్ 1/3",
+    "description": "త్రేతాయుగంలో లంకా సంగ్రామం సమయంలో జరిగిన అద్భుతమైన కథ.\nఅపారమైన శక్తులు ఉన్న కుంభకర్ణుడి వీరమరణం గురించి తెలుసుకోండి.\n\nపార్ట్ 1 / 3\n\nచిత్రాలు AI ద్వారా రూపొందించబడ్డాయి (AI-generated visuals).\nImages: Tipu's Summer Palace Mysore 08.jpg - Harvinder Chandigarh (CC BY 4.0), Wikimedia Commons",
+    "tags": [
+     "Ramayana",
+     "Kumbhakarna",
+     "Lord Rama",
+     "Telugu Stories",
+     "రామాయణం",
+     "కుంభకర్ణ వధ",
+     "Lanka War",
+     "Hindu Epics"
+    ]
+   },
+   "series": {
+    "id": "kumbhakarna-vadha-12082230",
+    "part": 1,
+    "total": 3
+   },
+   "run_id": "48176907478"
   }
  }
 }
