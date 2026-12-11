@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 77,
+ "next_id": 78,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -1762,6 +1762,30 @@
     "total": 3
    },
    "run_id": "48449733423"
+  },
+  "77": {
+   "status": "upload_pending",
+   "topic": "Kumbhakarna Vadha (Part 3)",
+   "data": {
+    "title": "కుంభకర్ణుని జాగరణ మరియు వీరమరణం | పార్ట్ 3/3",
+    "description": "త్రేతాయుగంలో లంకా సంగ్రామం సమయంలో జరిగిన అద్భుతమైన కథ.\nఅపారమైన శక్తులు ఉన్న కుంభకర్ణుడి వీరమరణం గురించి తెలుసుకోండి.\n\nపార్ట్ 3 / 3\n\nచిత్రాలు AI ద్వారా రూపొందించబడ్డాయి (AI-generated visuals).",
+    "tags": [
+     "Ramayana",
+     "Kumbhakarna",
+     "Lord Rama",
+     "Telugu Stories",
+     "రామాయణం",
+     "కుంభకర్ణ వధ",
+     "Lanka War",
+     "Hindu Epics"
+    ]
+   },
+   "series": {
+    "id": "kumbhakarna-vadha-12082230",
+    "part": 3,
+    "total": 3
+   },
+   "run_id": "48713881397"
   }
  }
 }
