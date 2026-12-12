@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 78,
+ "next_id": 79,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -1786,6 +1786,30 @@
     "total": 3
    },
    "run_id": "48713881397"
+  },
+  "78": {
+   "status": "upload_pending",
+   "topic": "Tataka Vadha - Rama's First Victory",
+   "data": {
+    "title": "శ్రీరాముని తొలి సమరం - తాటకా వధ | పార్ట్ 1/3",
+    "description": "త్రేతాయుగంలో అయోధ్య రాజకుమారుడు శ్రీరాముడు సాగించిన మొదటి ధర్మయుద్ధ వృత్తాంతం.\nవిశ్వామిత్ర మహర్షి యజ్ఞ రక్షణ కోసం దండకారణ్య అంచుల్లో జరిగిన ఆధ్యాత్మిక ఘట్టం.\n\nపార్ట్ 1 / 3\n\nచిత్రాలు AI ద్వారా రూపొందించబడ్డాయి (AI-generated visuals).\nImages: The Palace Complex Pravarapura (MNS-II site), Mansar 04.jpg - Rohit14400 (CC BY-SA 4.0), Wikimedia Commons",
+    "tags": [
+     "Ramayana Stories",
+     "Tataka Vadha",
+     "Sri Rama",
+     "Vishwamitra",
+     "Telugu Ramayanam",
+     "Spiritual Stories",
+     "Ramayana In Telugu",
+     "Epics Of India"
+    ]
+   },
+   "series": {
+    "id": "tataka-vadha-rama-s-first-victory-12120422",
+    "part": 1,
+    "total": 3
+   },
+   "run_id": "48930324394"
   }
  }
 }
