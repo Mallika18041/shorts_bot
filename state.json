@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 81,
+ "next_id": 82,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -1858,6 +1858,30 @@
     "total": 3
    },
    "run_id": "49199197968"
+  },
+  "81": {
+   "status": "upload_pending",
+   "topic": "Ravana Vadha - The Final Battle",
+   "data": {
+    "title": "రామ రావణ యుద్ధం - రావణ సంహారం | పార్ట్ 1/3",
+    "description": "త్రేతాయుగంలో లంకానగరంలో జరిగిన ధర్మ అధర్మాల మహాయుద్ధం.\nశ్రీరాముడు రావణాసురుడిని సంహరించి ధర్మాన్ని స్థాపించిన మహాఘట్టం.\n\nపార్ట్ 1 / 3\n\nచిత్రాలు AI ద్వారా రూపొందించబడ్డాయి (AI-generated visuals).",
+    "tags": [
+     "Ramayana",
+     "Ravana Vadha",
+     "Rama",
+     "Telugu Stories",
+     "రామాయణం",
+     "శ్రీరాముడు",
+     "రావణాసురుడు",
+     "Devotional"
+    ]
+   },
+   "series": {
+    "id": "ravana-vadha-the-final-battle-12150848",
+    "part": 1,
+    "total": 3
+   },
+   "run_id": "49500933900"
   }
  }
 }

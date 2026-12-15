@@ -1,130 +1,100 @@
 {
  "active": {
-  "id": "tataka-vadha-rama-s-first-victory-12120422",
+  "id": "ravana-vadha-the-final-battle-12150848",
   "niche": "ramayana",
-  "topic": "Tataka Vadha - Rama's First Victory",
-  "title": "శ్రీరాముని తొలి సమరం - తాటకా వధ",
-  "description": "త్రేతాయుగంలో అయోధ్య రాజకుమారుడు శ్రీరాముడు సాగించిన మొదటి ధర్మయుద్ధ వృత్తాంతం.\nవిశ్వామిత్ర మహర్షి యజ్ఞ రక్షణ కోసం దండకారణ్య అంచుల్లో జరిగిన ఆధ్యాత్మిక ఘట్టం.",
+  "topic": "Ravana Vadha - The Final Battle",
+  "title": "రామ రావణ యుద్ధం - రావణ సంహారం",
+  "description": "త్రేతాయుగంలో లంకానగరంలో జరిగిన ధర్మ అధర్మాల మహాయుద్ధం.\nశ్రీరాముడు రావణాసురుడిని సంహరించి ధర్మాన్ని స్థాపించిన మహాఘట్టం.",
   "tags": [
-   "Ramayana Stories",
-   "Tataka Vadha",
-   "Sri Rama",
-   "Vishwamitra",
-   "Telugu Ramayanam",
-   "Spiritual Stories",
-   "Ramayana In Telugu",
-   "Epics Of India"
+   "Ramayana",
+   "Ravana Vadha",
+   "Rama",
+   "Telugu Stories",
+   "రామాయణం",
+   "శ్రీరాముడు",
+   "రావణాసురుడు",
+   "Devotional"
   ],
   "total": 3,
-  "next_part": 4,
+  "next_part": 2,
   "parts": [
    {
-    "title": "విశ్వామిత్రుని కోరిక",
-    "summary": "Sage Vishwamitra arrives at King Dasharatha's court in Ayodhya requesting young Prince Rama to protect his sacred yajna from marauding demons. King Dasharatha hesitates out of deep fatherly love, but Sage Vasistha advises him to trust Vishwamitra, leading Dasharatha to send Rama and Lakshmana with the great sage."
+    "title": "భయంకరమైన యుద్ధ ప్రారంభం",
+    "summary": "Ravana enters the battleground in a mighty chariot with divine weapons. Lord Rama fights bravely from the ground until Lord Indra sends his divine chariot with charioteer Matali. As the fierce battle escalates, Rama shoots a deadly arrow that cuts off one of Ravana's heads, but to everyone's shock, a new head instantly regenerates in its place."
    },
    {
-    "title": "భయంకర అడవిలో తాటక",
-    "summary": "Vishwamitra leads the princes into a dark, cursed forest ruled by the feared demoness Tataka, who attacks them with a shower of boulders. Rama hesitates to strike a woman, but Vishwamitra instructs him that protecting the righteous overrides all hesitation when fighting evil."
+    "title": "తెగని శిరస్సులు - ముమ్మరమైన పోరు",
+    "summary": "Rama repeatedly severs Ravana's heads and arms, yet they keep growing back instantly due to Ravana's boons. The celestial beings and the vanara army watch with deep anxiety as the battle seems endless. Matali reminds Rama of Agastya Maharshi's guidance and the ultimate divine weapon crafted by Brahma."
    },
    {
-    "title": "తాటకా వధ - దివ్యాస్త్ర గ్రహణం",
-    "summary": "Rama aims a swift arrow guided by sound and slays Tataka, instantly liberating the forest from her tyranny and terror. Grateful and overjoyed, Sage Vishwamitra bestows powerful divine weapons (Astras) upon Rama and Lakshmana, ensuring the sacred yajna is completed peacefully."
+    "title": "బ్రహ్మాస్త్ర ప్రయోగం - రావణ సంహారం",
+    "summary": "Rama recites the holy Aditya Hrudayam, invokes the invincible Brahmastra, and aims it directly at Ravana's heart where the divine nectar of immortality lay hidden. The weapon pierces Ravana, ending his tyranny, restoring cosmic order, and marking the triumph of righteousness."
    }
   ],
   "made": {
    "1": {
     "lines": [
-     "పదహారేళ్ళ కుర్రాడు ఒక భయంకరమైన రాక్షసిని ఎలా అంతం చేశాడో తెలుసా?",
-     "అయోధ్యా నగరంలో దశరథ మహారాజు సభకు మహర్షి విశ్వామిత్రుడు వచ్చారు.",
-     "నా యజ్ఞాన్ని రాక్షసులు పాడుచేస్తున్నారు, రక్షణగా శ్రీరాముడిని నా వెంట పంపు.",
-     "ఆ మాట వినగానే దశరథ మహారాజు మనసు భయంతో వణికిపోయింది.",
-     "చిన్నవాడైన రాముడు ఆ భయంకర రాక్షసులతో ఎలా పోరాడగలడు?",
-     "నా ప్రాణాలైనా ఇస్తాను కానీ నా కంటిపాప రాముడిని పంపలేను.",
-     "అప్పుడు రాజగురువు వశిష్ట మహర్షి దశరథునికి నచ్చజెప్పి ధైర్యం చెప్పారు.",
-     "విశ్వామిత్రుని మహిమ గొప్పది, రాముడిని ఆయన వెంట ధైర్యంగా పంపు.",
-     "గురువు మాట విని దశరథుడు రాముడు, లక్ష్మణులను విశ్వామిత్రునితో పంపాడు.",
-     "చీకటి అడవిలో వారి కోసం ఎలాంటి భయంకర రాక్షసి వేచి ఉందో తెలుసా?",
-     "తర్వాతి భాగం కోసం వెంటనే మన ఛానెల్‌ని ఫాలో అవ్వండి!"
-    ]
-   },
-   "2": {
-    "lines": [
-     "విశ్వామిత్రునితో కలసి శ్రీరామలక్ష్మణులు భయంకరమైన అడవిలోకి అడుగుపెట్టారు.",
-     "శపించబడిన ఆ చీకటి అడవిలో తాటక అనే రాక్షసి రాజ్యమేలుతోంది.",
-     "హఠాత్తుగా పెద్ద గర్జనతో రాళ్ళ వర్షం కురిపిస్తూ తాటక విరుచుకుపడింది.",
-     "స్త్రీపై ఆయుధం ప్రయోగించడానికి శ్రీరాముడు ఒక్క క్షణం సందేహించాడు.",
-     "గురుదేవా, స్త్రీపై బాణం ప్రయోగించడం ధర్మమేనా? నా మనసు ఒప్పుకోవడం లేదు.",
-     "రామా, లోకకళ్యాణం కోసం దుష్టులను అంతం చేయడంలో తప్పు లేదు.",
-     "ప్రజా రక్షణే నీ పరమ ధర్మం, వెంటనే ఆ రాక్షసిని సంహరించు.",
-     "గురువు ఆజ్ఞతో శ్రీరాముడు ధనుస్సు ఎక్కుపెట్టి వింటినారి మీటాడు.",
-     "శ్రీరాముని మొదటి బాణం తాటకను ఎలా అంతం చేసిందో తెలుసా?",
-     "చివరి భాగం కోసం వెంటనే మన ఛానెల్‌ని ఫాలో అవ్వండి!"
-    ]
-   },
-   "3": {
-    "lines": [
-     "గురువు ఆజ్ఞతో శ్రీరాముడు తాటకపై బాణం ఎక్కుపెట్టాడు.",
-     "శబ్దవేధి విద్యతో రాముడు వదిలిన బాణం తాటక గుండెను తాకింది.",
-     "ఆ భయంకర రాక్షసి నేలకొరిగి అడవికి విముక్తి లభించింది.",
-     "రామా, నీ ధర్మనిష్ఠతో ఈ అడవిని భయం నుండి కాపాడావు!",
-     "లోకకళ్యాణం కోసం మీకు అత్యంత శక్తివంతమైన దివ్యాస్త్రాలను ప్రసాదిస్తున్నాను!",
-     "గురుదేవా, మీ ఆశీస్సులతో యజ్ఞాన్ని విజయవంతంగా పూర్తి చేస్తాము.",
-     "విశ్వామిత్రుని దివ్య యజ్ఞం శ్రీరాముని రక్షణలో ప్రశాంతంగా పూర్తయింది.",
-     "ఇది శ్రీరాముని ధర్మవిజయానికి మరియు అవతార కార్యానికి తొలి విజయం.",
-     "అడవి ప్రశాంతంగా మారింది, దేవతలు పూలవర్షం కురిపించారు.",
-     "తదుపరి కథ సీతాస్వయంవరం కోసం మన ఛానెల్‌ని వెంటనే సబ్‌స్క్రైబ్ చేయండి!"
+     "రామ రావణ అంతిమ యుద్ధంలో ఆశ్చర్యకరమైన ఘట్టం ఏంటో తెలుసా?",
+     "రావణాసురుడు దివ్య రథంపై భయంకరమైన ఆయుధాలతో యుద్ధరంగానికి వచ్చాడు.",
+     "శ్రీరాముడు నేలపై నిలబడే ఆ రాక్షస రాజుతో వీరోచితంగా పోరాడుతున్నాడు.",
+     "రాముడు నేలపై ఉన్నాడు, వెంటనే నా దివ్య రథాన్ని పంపించండి!",
+     "శ్రీరామా! దేవేంద్రుడు పంపిన ఈ రథాన్ని ఎక్కి యుద్ధం చేయండి!",
+     "రథం ఎక్కిన రాముడు రావణుడిపై తీవ్రమైన బాణాల వర్షం కురిపించాడు.",
+     "ఈ శక్తివంతమైన బాణంతో రావణుడి అధర్మానికి అంతం పలుకుతాను!",
+     "రాముడు వదిలిన బాణం రావణుడి ఒక శిరస్సును తెంచి పడేసింది.",
+     "కానీ మరుక్షణమే అందరూ షాక్ అయ్యేలా కొత్త శిరస్సు మొలిచింది!",
+     "అసలు రావణుడికి చావు లేదా? తెలుసుకోవడానికి పార్ట్ 2 కోసం ఫాలో అవ్వండి!"
     ]
    }
   },
   "bible": {
-   "era_look": "Vedic Treta Yuga India, opulent ancient Vedic architecture in Ayodhya, warm golden sunlight shifting to ominous dark wilderness palette, dramatic warm-and-cool cinematic lighting, majestic yet tense mood.",
+   "era_look": "Ancient Treta Yuga epic India set on the rugged battlefield of Lanka, featuring divine mythical architecture, a fiery golden sunset pierced by dusty embers, rich crimson and metallic gold color palette, dramatic volumetric lighting, and a tense, heroic mood.",
    "characters": [
     {
      "id": "c1",
-     "name": "Prince Rama",
-     "role": "Sixteen-year-old heroic prince of Ayodhya",
-     "age": "16",
+     "name": "Lord Rama",
+     "role": "Virtuous prince of Ayodhya and avatar of righteousness",
+     "age": "30",
      "gender": "male",
-     "personality": "valiant, obedient, serene",
-     "voice": "calm, deep, graceful",
-     "look": "Sixteen-year-old prince with golden-bronze skin, serene dark almond eyes, dark wavy shoulder-length hair, wearing a bright yellow silk angavastram and dhoti, gold armlets, and a modest gold royal neckpiece."
+     "personality": "resolute, serene, heroic",
+     "voice": "deep, calm, commandingly noble",
+     "look": "A 30-year-old warrior prince with smooth blue-toned dusky skin, oval face, serene dark eyes, long black wavy hair bound in a neat topknot, wearing a vibrant yellow silk dhoti, golden armlets, and a polished bronze chest ornament."
     },
     {
      "id": "c2",
-     "name": "King Dasharatha",
-     "role": "Ruler of Ayodhya and father of Rama",
-     "age": "60",
+     "name": "Ravana",
+     "role": "Mighty king of Lanka with ten heads",
+     "age": "45",
      "gender": "male",
-     "personality": "deeply loving, emotional, dignified",
-     "voice": "trembling, rich, tearful",
-     "look": "Sixty-year-old king with light bronze skin, graying dark hair and full neatly trimmed beard, wearing a crimson silk robe with gold embroidery and a jeweled golden crown."
+     "personality": "arrogant, fierce, unyielding",
+     "voice": "booming, deep, menacing",
+     "look": "A powerful 45-year-old king with bronze skin, angular jaw, fiercely glowing dark eyes, thick black mustache, dressed in a rich black and gold silk angavastram with a heavy ruby-studded neckplate and a towering spiked golden crown."
     },
     {
      "id": "c3",
-     "name": "Sage Vishwamitra",
-     "role": "Revered Brahmarshi and powerful sage",
-     "age": "65",
+     "name": "Lord Indra",
+     "role": "King of the heavens observing the battle",
+     "age": "35",
      "gender": "male",
-     "personality": "stern, powerful, resolute",
-     "voice": "resonant, booming, authoritative",
-     "look": "Sixty-five-year-old ascetic sage with deeply tanned skin, piercing dark eyes, long matted brown hair and long gray beard, wearing saffron bark-cloth robes and rudraksha bead necklaces."
+     "personality": "regal, decisive, watchful",
+     "voice": "clear, authoritative, celestial",
+     "look": "A majestic 35-year-old celestial king with fair radiant skin, sharp features, glowing almond eyes, a neat dark beard, wearing a white silk tunic trimmed in gold thread and an intricate silver tiara."
     },
     {
      "id": "c4",
-     "name": "Sage Vasistha",
-     "role": "Royal Guru of Ayodhya",
-     "age": "70",
+     "name": "Matali",
+     "role": "Indra's divine charioteer",
+     "age": "28",
      "gender": "male",
-     "personality": "wise, calm, reassuring",
-     "voice": "soothing, tranquil, gentle",
-     "look": "Seventy-year-old guru with pale olive skin, gentle brown eyes, long white hair tied in a high topknot and full white beard, wearing crisp white linen robes and sacred wood beads."
+     "personality": "devoted, swift, respectful",
+     "voice": "earnest, respectful, energetic",
+     "look": "A 28-year-old celestial charioteer with warm golden skin, slender face, bright expressive eyes, sleek black hair gathered back, wearing a sky-blue silk tunic with silver trim and subtle bronze wrist guards."
     }
    ]
   },
   "portraits": {
-   "c1": "series/tataka-vadha-rama-s-first-victory-12120422/char_c1.jpg",
-   "c2": "series/tataka-vadha-rama-s-first-victory-12120422/char_c2.jpg"
+   "c1": "series/ravana-vadha-the-final-battle-12150848/char_c1.jpg"
   }
  },
- "count": 22
+ "count": 23
 }
