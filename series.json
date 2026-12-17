@@ -1,130 +1,100 @@
 {
  "active": {
-  "id": "ravana-vadha-the-final-battle-12150848",
+  "id": "surpanakha-in-panchavati-12171717",
   "niche": "ramayana",
-  "topic": "Ravana Vadha - The Final Battle",
-  "title": "రామ రావణ యుద్ధం - రావణ సంహారం",
-  "description": "త్రేతాయుగంలో లంకానగరంలో జరిగిన ధర్మ అధర్మాల మహాయుద్ధం.\nశ్రీరాముడు రావణాసురుడిని సంహరించి ధర్మాన్ని స్థాపించిన మహాఘట్టం.",
+  "topic": "Surpanakha in Panchavati",
+  "title": "పంచవటిలో శూర్పణఖ - రామాయణంలో మలుపు తిప్పిన ఘట్టం",
+  "description": "త్రేతాయుగంలో దండకారణ్యంలోని పంచవటి ప్రాంతంలో జరిగిన పవిత్ర గాధ.\nశ్రీరాముడు, సీతాదేవి మరియు లక్ష్మణుల వనవాస కాలంలో చోటుచేసుకున్న ముఖ్య ఘట్టం.",
   "tags": [
    "Ramayana",
-   "Ravana Vadha",
+   "Surpanakha",
    "Rama",
+   "Panchavati",
+   "Sita",
    "Telugu Stories",
    "రామాయణం",
-   "శ్రీరాముడు",
-   "రావణాసురుడు",
-   "Devotional"
+   "పంచవటి"
   ],
   "total": 3,
-  "next_part": 4,
+  "next_part": 2,
   "parts": [
    {
-    "title": "భయంకరమైన యుద్ధ ప్రారంభం",
-    "summary": "Ravana enters the battleground in a mighty chariot with divine weapons. Lord Rama fights bravely from the ground until Lord Indra sends his divine chariot with charioteer Matali. As the fierce battle escalates, Rama shoots a deadly arrow that cuts off one of Ravana's heads, but to everyone's shock, a new head instantly regenerates in its place."
+    "title": "శూర్పణఖ ఆగమనం",
+    "summary": "During their exile in Panchavati near the Godavari river, Rama, Sita, and Lakshmana live peacefully. Surpanakha, sister of Ravana, wanders into Panchavati and is enchanted by Rama's divine form. She transforms into a beautiful maiden and asks Rama to marry her. Rama politely declines, stating he is devoted to Sita, and suggests she try Lakshmana. When Lakshmana also turns her down, an enraged Surpanakha assumes her hideous demon form and lunges to attack Sita."
    },
    {
-    "title": "తెగని శిరస్సులు - ముమ్మరమైన పోరు",
-    "summary": "Rama repeatedly severs Ravana's heads and arms, yet they keep growing back instantly due to Ravana's boons. The celestial beings and the vanara army watch with deep anxiety as the battle seems endless. Matali reminds Rama of Agastya Maharshi's guidance and the ultimate divine weapon crafted by Brahma."
+    "title": "లక్ష్మణుని దండన",
+    "summary": "To protect Sita from Surpanakha's deadly assault, Lakshmana steps in and cuts off Surpanakha's nose and ears with his sword. Wounded and humiliated, Surpanakha flees to her brothers Khara and Dushana in Janasthana. Enraged by her disfigurement, Khara mobilizes a massive army of 14,000 fierce demons and marches toward Panchavati to destroy Rama and Lakshmana."
    },
    {
-    "title": "బ్రహ్మాస్త్ర ప్రయోగం - రావణ సంహారం",
-    "summary": "Rama recites the holy Aditya Hrudayam, invokes the invincible Brahmastra, and aims it directly at Ravana's heart where the divine nectar of immortality lay hidden. The weapon pierces Ravana, ending his tyranny, restoring cosmic order, and marking the triumph of righteousness."
+    "title": "ఖర దూషణుల సంహారం",
+    "summary": "As the 14,000 demons attack Panchavati, Rama instructs Lakshmana to guard Sita inside a secure cave while Rama stands alone against the demon horde. With incredible archery and divine weapons, Lord Rama single-handedly destroys Khara, Dushana, and their entire army. Surpanakha escapes to Lanka and incites Ravana to abduct Sita, leading to the ultimate turning point of the Ramayana."
    }
   ],
   "made": {
    "1": {
     "lines": [
-     "రామ రావణ అంతిమ యుద్ధంలో ఆశ్చర్యకరమైన ఘట్టం ఏంటో తెలుసా?",
-     "రావణాసురుడు దివ్య రథంపై భయంకరమైన ఆయుధాలతో యుద్ధరంగానికి వచ్చాడు.",
-     "శ్రీరాముడు నేలపై నిలబడే ఆ రాక్షస రాజుతో వీరోచితంగా పోరాడుతున్నాడు.",
-     "రాముడు నేలపై ఉన్నాడు, వెంటనే నా దివ్య రథాన్ని పంపించండి!",
-     "శ్రీరామా! దేవేంద్రుడు పంపిన ఈ రథాన్ని ఎక్కి యుద్ధం చేయండి!",
-     "రథం ఎక్కిన రాముడు రావణుడిపై తీవ్రమైన బాణాల వర్షం కురిపించాడు.",
-     "ఈ శక్తివంతమైన బాణంతో రావణుడి అధర్మానికి అంతం పలుకుతాను!",
-     "రాముడు వదిలిన బాణం రావణుడి ఒక శిరస్సును తెంచి పడేసింది.",
-     "కానీ మరుక్షణమే అందరూ షాక్ అయ్యేలా కొత్త శిరస్సు మొలిచింది!",
-     "అసలు రావణుడికి చావు లేదా? తెలుసుకోవడానికి పార్ట్ 2 కోసం ఫాలో అవ్వండి!"
-    ]
-   },
-   "2": {
-    "lines": [
-     "రాముడు నరికిన రావణుడి తల స్థానంలో వెంటనే కొత్త శిరస్సు మొలిచింది.",
-     "శ్రీరాముడు రావణుడి శిరస్సులను, చేతులను పదే పదే తెగనరుకుతున్నాడు.",
-     "కానీ రావణుడి వరాల ప్రభావంతో అవి వెంటనే తిరిగి మొలుస్తూనే ఉన్నాయి!",
-     "ఎన్ని తలలు తెగనరికినా ఈ రాక్షసుడు చావడం లేదు ఏంటి?",
-     "ఈ అంతం లేని యుద్ధాన్ని చూసి వానర సైన్యం తీవ్ర ఆందోళన చెందింది.",
-     "ఆకాశం నుంచి చూస్తున్న దేవతలు కూడా భయంతో వణికిపోయారు.",
-     "శ్రీరామా! అగస్త్య మహర్షి ఉపదేశించిన ఆదిత్య హృదయాన్ని స్మరించండి!",
-     "బ్రహ్మదేవుడు సృష్టించిన అమోఘమైన దివ్య బ్రహ్మాస్త్రాన్ని ప్రయోగించండి!",
-     "ఆ మాటలతో శ్రీరాముడు మహా శక్తివంతమైన బ్రహ్మాస్త్రాన్ని చేతిలోకి తీసుకున్నాడు.",
-     "బ్రహ్మాస్త్రం రావణుడిని అంతం చేయగలిగిందా? తెలుసుకోవడానికి పార్ట్ 3 కోసం ఫాలో అవ్వండి!"
-    ]
-   },
-   "3": {
-    "lines": [
-     "రావణుడిని అంతం చేయడానికి శ్రీరాముడు మహా శక్తివంతమైన బ్రహ్మాస్త్రాన్ని సంధించాడు.",
-     "ఆదిత్య హృదయాన్ని స్మరిస్తూ, సూర్యదేవుని ఆశీస్సులతో ధనుస్సును గట్టిగా లాగాడు.",
-     "ఓ దివ్య బ్రహ్మాస్త్రమా! లోకాలను పీడిస్తున్న ఈ రాక్షస శక్తిని అంతం చేయి!",
-     "అధర్మాన్ని అంతమొందించి, ధర్మ విజయాన్ని లోకానికి ప్రసాదించు!",
-     "సాంప్రదాయ కథనాల ప్రకారం, రావణుడి అమృతస్థానమైన హృదయాన్ని గురిచూసి బాణం విడిచాడు.",
-     "ఆ మహా బాణం పిడుగులా వచ్చి రావణుడి గుండెను చీల్చుకుని వెళ్లింది.",
-     "జై శ్రీరామ్! లోకాలను భయపెట్టిన ఆ రావణాసురుడు నేలకూలాడు!",
-     "ఆకాశం నుండి దేవతలు పూలవర్షం కురిపించగా, జగత్తులో శాంతి నెలకొంది.",
-     "శ్రీరాముని ధర్మవిజయం చెడుపై మంచి సాధించిన నిత్య విజయానికి ప్రతీకగా నిలిచింది.",
-     "ఇటువంటి మరెన్నో భక్తిసారమైన పురాణ కథల కోసం మా ఛానెల్‌ని సబ్‌స్క్రైబ్ చేసుకోండి!"
+     "పంచవటి అరణ్యంలో రాముడి ప్రశాంత జీవితాన్ని ఒక భయంకరమైన రాక్షసి మార్చేసింది!",
+     "గోదావరి తీరాన సీతారామ లక్ష్మణులు ప్రశాంతంగా కుటీరం నిర్మించుకుని ఉన్నారు.",
+     "అక్కడికి వచ్చిన రావణుని చెల్లెలు శూర్పణఖ, రాముడి దివ్యరూపానికి మోహపడింది.",
+     "తానూ ఒక సుందర రూపంలోకి మారి శ్రీరాముడిని వివాహం చేసుకోమని అడిగింది.",
+     "ఓ సుందరాంగ, నన్ను పెళ్లి చేసుకుని ఈ అడవిలో నాతో సంతోషంగా ఉండు.",
+     "నా భార్య సీత నాకు ప్రాణం, నీవు నా తమ్ముడు లక్ష్మణుడిని అడుగు.",
+     "లక్ష్మణుడు కూడా ఆమె అభ్యర్థనను సగౌరవంగా తిరస్కరించాడు.",
+     "ఈ సీత వల్లే మీరు నన్ను తిరస్కరిస్తున్నారు, ఈమెను ఇప్పుడే మింగేస్తాను!",
+     "శూర్పణఖ తన నిజమైన భయంకర రాక్షస రూపంతో సీతాదేవిపైకి విరుచుకుపడింది!",
+     "లక్ష్మణుడు సీతను ఎలా రక్షించాడో తెలుసుకోవడానికి పార్ట్ 2 కోసం సబ్‌స్క్రైబ్ చేయండి!"
     ]
    }
   },
   "bible": {
-   "era_look": "Ancient Treta Yuga epic India set on the rugged battlefield of Lanka, featuring divine mythical architecture, a fiery golden sunset pierced by dusty embers, rich crimson and metallic gold color palette, dramatic volumetric lighting, and a tense, heroic mood.",
+   "era_look": "Ancient Vedic India during the Treta Yuga in Panchavati forest, featuring dense green canopy along the glistening Godavari river, warm sun-dappled lighting, an earthy ochre palette, and a peaceful yet ominous atmosphere.",
    "characters": [
     {
      "id": "c1",
-     "name": "Lord Rama",
-     "role": "Virtuous prince of Ayodhya and avatar of righteousness",
-     "age": "30",
+     "name": "Rama",
+     "role": "Prince of Ayodhya and avatar of virtue",
+     "age": "28",
      "gender": "male",
-     "personality": "resolute, serene, heroic",
-     "voice": "deep, calm, commandingly noble",
-     "look": "A 30-year-old warrior prince with smooth blue-toned dusky skin, oval face, serene dark eyes, long black wavy hair bound in a neat topknot, wearing a vibrant yellow silk dhoti, golden armlets, and a polished bronze chest ornament."
+     "personality": "serene, righteous, dignified",
+     "voice": "calm, deep, resonant",
+     "look": "A 28-year-old warrior prince with dark sapphire skin, serene almond eyes, a high hair knot, wearing simple brown tree-bark valkala robes with rustic copper armlets."
     },
     {
      "id": "c2",
-     "name": "Ravana",
-     "role": "Mighty king of Lanka with ten heads",
-     "age": "45",
-     "gender": "male",
-     "personality": "arrogant, fierce, unyielding",
-     "voice": "booming, deep, menacing",
-     "look": "A powerful 45-year-old king with bronze skin, angular jaw, fiercely glowing dark eyes, thick black mustache, dressed in a rich black and gold silk angavastram with a heavy ruby-studded neckplate and a towering spiked golden crown."
+     "name": "Sita",
+     "role": "Princess of Mithila and wife of Rama",
+     "age": "24",
+     "gender": "female",
+     "personality": "graceful, devoted, tranquil",
+     "voice": "soft, sweet, melodic",
+     "look": "A 24-year-old princess with radiant warm ivory skin, expressive dark eyes, long braided black hair with forest blossoms, dressed in a saffron silk saree and silver neckband."
     },
     {
      "id": "c3",
-     "name": "Lord Indra",
-     "role": "King of the heavens observing the battle",
-     "age": "35",
+     "name": "Lakshmana",
+     "role": "Loyal younger brother of Rama",
+     "age": "26",
      "gender": "male",
-     "personality": "regal, decisive, watchful",
-     "voice": "clear, authoritative, celestial",
-     "look": "A majestic 35-year-old celestial king with fair radiant skin, sharp features, glowing almond eyes, a neat dark beard, wearing a white silk tunic trimmed in gold thread and an intricate silver tiara."
+     "personality": "protective, dutiful, sharp",
+     "voice": "crisp, resolute, firm",
+     "look": "A 26-year-old warrior with fair golden skin, a sharp jawline, high topknot hair, dressed in earthen orange valkala robes with a leather quiver strap across his chest."
     },
     {
      "id": "c4",
-     "name": "Matali",
-     "role": "Indra's divine charioteer",
-     "age": "28",
-     "gender": "male",
-     "personality": "devoted, swift, respectful",
-     "voice": "earnest, respectful, energetic",
-     "look": "A 28-year-old celestial charioteer with warm golden skin, slender face, bright expressive eyes, sleek black hair gathered back, wearing a sky-blue silk tunic with silver trim and subtle bronze wrist guards."
+     "name": "Surpanakha",
+     "role": "Demoness sister of Ravana disguised as a maiden",
+     "age": "25",
+     "gender": "female",
+     "personality": "captivating, fickle, fierce",
+     "voice": "alluring turning raspy and harsh",
+     "look": "A 25-year-old woman with pale glowing skin, sharp striking facial features, dark glossy hair tied with lotus buds, wearing a vibrant crimson draped silk attire with golden waist chains."
     }
    ]
   },
   "portraits": {
-   "c1": "series/ravana-vadha-the-final-battle-12150848/char_c1.jpg",
-   "c2": "series/ravana-vadha-the-final-battle-12150848/char_c2.jpg",
-   "c3": "series/ravana-vadha-the-final-battle-12150848/char_c3.jpg"
+   "c1": "series/surpanakha-in-panchavati-12171717/char_c1.jpg"
   }
  },
- "count": 23
+ "count": 24
 }
