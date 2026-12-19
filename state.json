@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 86,
+ "next_id": 87,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -1978,6 +1978,30 @@
     "total": 3
    },
    "run_id": "50342560748"
+  },
+  "86": {
+   "status": "upload_pending",
+   "topic": "Surpanakha in Panchavati (Part 3)",
+   "data": {
+    "title": "పంచవటిలో శూర్పణఖ - రామాయణంలో మలుపు తిప్పిన ఘట్టం | పార్ట్ 3/3",
+    "description": "త్రేతాయుగంలో దండకారణ్యంలోని పంచవటి ప్రాంతంలో జరిగిన పవిత్ర గాధ.\nశ్రీరాముడు, సీతాదేవి మరియు లక్ష్మణుల వనవాస కాలంలో చోటుచేసుకున్న ముఖ్య ఘట్టం.\n\nపార్ట్ 3 / 3\n\nచిత్రాలు AI ద్వారా రూపొందించబడ్డాయి (AI-generated visuals).",
+    "tags": [
+     "Ramayana",
+     "Surpanakha",
+     "Rama",
+     "Panchavati",
+     "Sita",
+     "Telugu Stories",
+     "రామాయణం",
+     "పంచవటి"
+    ]
+   },
+   "series": {
+    "id": "surpanakha-in-panchavati-12171717",
+    "part": 3,
+    "total": 3
+   },
+   "run_id": "50507923352"
   }
  }
 }
