@@ -1,129 +1,98 @@
 {
  "active": {
-  "id": "surpanakha-in-panchavati-12171717",
+  "id": "first-meeting-of-rama-and-hanuman-12201622",
   "niche": "ramayana",
-  "topic": "Surpanakha in Panchavati",
-  "title": "పంచవటిలో శూర్పణఖ - రామాయణంలో మలుపు తిప్పిన ఘట్టం",
-  "description": "త్రేతాయుగంలో దండకారణ్యంలోని పంచవటి ప్రాంతంలో జరిగిన పవిత్ర గాధ.\nశ్రీరాముడు, సీతాదేవి మరియు లక్ష్మణుల వనవాస కాలంలో చోటుచేసుకున్న ముఖ్య ఘట్టం.",
+  "topic": "First Meeting of Rama and Hanuman",
+  "title": "రాముడు - హనుమంతుడి తొలి కలయిక కథ",
+  "description": "త్రేతాయుగంలో కిష్కింధ సమీపంలోని రుష్యమూక పర్వతం వద్ద జరిగిన అద్భుత ఘట్టం.\nశ్రీరాముడు మరియు హనుమంతుడు మొదటిసారి ఎలా కలుసుకున్నారో తెలిపే పవిత్ర కథనం.",
   "tags": [
    "Ramayana",
-   "Surpanakha",
-   "Rama",
-   "Panchavati",
-   "Sita",
+   "Hanuman",
+   "Sri Rama",
    "Telugu Stories",
+   "Kishkindha",
+   "Sugriva",
    "రామాయణం",
-   "పంచవటి"
+   "హనుమంతుడు"
   ],
   "total": 3,
-  "next_part": 4,
+  "next_part": 2,
   "parts": [
    {
-    "title": "శూర్పణఖ ఆగమనం",
-    "summary": "During their exile in Panchavati near the Godavari river, Rama, Sita, and Lakshmana live peacefully. Surpanakha, sister of Ravana, wanders into Panchavati and is enchanted by Rama's divine form. She transforms into a beautiful maiden and asks Rama to marry her. Rama politely declines, stating he is devoted to Sita, and suggests she try Lakshmana. When Lakshmana also turns her down, an enraged Surpanakha assumes her hideous demon form and lunges to attack Sita."
+    "title": "భయపడిన సుగ్రీవుడు",
+    "summary": "Rama and Lakshmana wander through the forests searching for Sita and reach the foot of Rishyamuka mountain. Sugriva spots the two powerful archers from the hilltop and panics, suspecting that his fierce brother Vali sent them to kill him. Terrified, Sugriva calls upon his wisest advisor Hanuman to approach the strangers in secret."
    },
    {
-    "title": "లక్ష్మణుని దండన",
-    "summary": "To protect Sita from Surpanakha's deadly assault, Lakshmana steps in and cuts off Surpanakha's nose and ears with his sword. Wounded and humiliated, Surpanakha flees to her brothers Khara and Dushana in Janasthana. Enraged by her disfigurement, Khara mobilizes a massive army of 14,000 fierce demons and marches toward Panchavati to destroy Rama and Lakshmana."
+    "title": "బ్రాహ్మణ రూపంలో హనుమంతుడు",
+    "summary": "Hanuman disguises himself as a humble young scholar and approaches Rama and Lakshmana with utmost humility. He praises their radiant divine appearance with flawless, poetic Sanskrit, asking about their purpose. Lord Rama is deeply moved by Hanuman's faultless grammar and eloquent tone, remarking to Lakshmana that this scholar must be a master of the Vedas."
    },
    {
-    "title": "ఖర దూషణుల సంహారం",
-    "summary": "As the 14,000 demons attack Panchavati, Rama instructs Lakshmana to guard Sita inside a secure cave while Rama stands alone against the demon horde. With incredible archery and divine weapons, Lord Rama single-handedly destroys Khara, Dushana, and their entire army. Surpanakha escapes to Lanka and incites Ravana to abduct Sita, leading to the ultimate turning point of the Ramayana."
+    "title": "అక్షయమైన మైత్రిబంధం",
+    "summary": "Hanuman reveals his true form as the minister of Sugriva and explains Sugriva's exile by Vali. Upon learning that Rama is searching for Sita, Hanuman joyfully promises to unite Rama and Sugriva in friendship. Hanuman carries Rama and Lakshmana on his shoulders to the summit, beginning the sacred alliance of the Ramayana."
    }
   ],
   "made": {
    "1": {
     "lines": [
-     "పంచవటి అరణ్యంలో రాముడి ప్రశాంత జీవితాన్ని ఒక భయంకరమైన రాక్షసి మార్చేసింది!",
-     "గోదావరి తీరాన సీతారామ లక్ష్మణులు ప్రశాంతంగా కుటీరం నిర్మించుకుని ఉన్నారు.",
-     "అక్కడికి వచ్చిన రావణుని చెల్లెలు శూర్పణఖ, రాముడి దివ్యరూపానికి మోహపడింది.",
-     "తానూ ఒక సుందర రూపంలోకి మారి శ్రీరాముడిని వివాహం చేసుకోమని అడిగింది.",
-     "ఓ సుందరాంగ, నన్ను పెళ్లి చేసుకుని ఈ అడవిలో నాతో సంతోషంగా ఉండు.",
-     "నా భార్య సీత నాకు ప్రాణం, నీవు నా తమ్ముడు లక్ష్మణుడిని అడుగు.",
-     "లక్ష్మణుడు కూడా ఆమె అభ్యర్థనను సగౌరవంగా తిరస్కరించాడు.",
-     "ఈ సీత వల్లే మీరు నన్ను తిరస్కరిస్తున్నారు, ఈమెను ఇప్పుడే మింగేస్తాను!",
-     "శూర్పణఖ తన నిజమైన భయంకర రాక్షస రూపంతో సీతాదేవిపైకి విరుచుకుపడింది!",
-     "లక్ష్మణుడు సీతను ఎలా రక్షించాడో తెలుసుకోవడానికి పార్ట్ 2 కోసం సబ్‌స్క్రైబ్ చేయండి!"
-    ]
-   },
-   "2": {
-    "lines": [
-     "సీతాదేవిపైకి విరుచుకుపడ్డ శూర్పణఖను చూసి లక్ష్మణుడు కోపంతో రగిలిపోయాడు.",
-     "సీతను రక్షించడానికి లక్ష్మణుడు తన పదునైన ఖడ్గంతో శూర్పణఖ ముక్కు, చెవులు కోసేశాడు.",
-     "నన్ను ఇంతగా అవమానిస్తారా, మీ రక్తంతో నా దాహం తీర్చుకుంటాను!",
-     "రోదిస్తూ శూర్పణఖ జనస్థానంలోని తన అన్నలు ఖర దూషనుల వద్దకు పరుగెత్తింది.",
-     "అన్నా, ఆ మానవులు నన్ను ఇలా విరూపిగా మార్చారు, వారిని అంతం చేయండి!",
-     "నా చెల్లెలికి ఈ గతి పట్టిన ఆ మానవులను ఇప్పుడే మట్టిలో కలిపేస్తాను!",
-     "తీవ్ర ఆగ్రహంతో ఖరుడు పధ్నాలుగు వేల మంది భయంకర రాక్షస సైన్యాన్ని సిద్ధం చేశాడు.",
-     "రాక్షస మూకలు పంచవటి వైపు యుద్ధ శంఖం పూరిస్తూ దాడికి బయలుదేరాయి.",
-     "పధ్నాలుగు వేల రాక్షసులను రాముడు ఒక్కడే ఎలా ఎదుర్కొన్నాడో తెలుసుకోవడానికి పార్ట్ 3 చూడండి!"
-    ]
-   },
-   "3": {
-    "lines": [
-     "ఖర దూషణుల నాయకత్వంలో పద్నాలుగు వేల రాక్షస సైన్యం పంచవటిపై విరుచుకుపడింది.",
-     "లక్ష్మణా, సీతను సురక్షితమైన గుహలోకి తీసుకువెళ్లి కంటికి రెప్పలా కాపాడు!",
-     "అన్నా, నీవు ఒక్కడివే ఈ రాక్షస మూకను ఎలా ఎదుర్కొంటావు?",
-     "ధర్మం నా వైపు ఉంది, ఈ దుష్టులను నేను ఒక్కడినే సంహరిస్తాను!",
-     "శ్రీరాముడు కోదండం ధరించి ఒంటరిగా ఆ మహా సైన్యం ఎదుట నిలిచాడు.",
-     "రాముని బాణాల వర్షానికి రాక్షస సేనలు పిట్టల్లా నేలకూలాయి.",
-     "భీకర యుద్ధం తర్వాత రాముడు ఖర దూషణులనూ తన దివ్యాస్త్రాలతో సంహరించాడు.",
-     "అన్నయ్యా రావణా, పంచవటిలో మన రాక్షస వంశానికే తీరని అవమానం జరిగింది!",
-     "శూర్పణఖ మాటలతో ప్రతీకారంతో రగిలిపోయిన రావణుడు సీతాపహరణానికి సిద్ధమయ్యాడు.",
-     "ధర్మవిజయంతో ముగిసిన ఈ కథ తరువాయి భాగాన్ని మన ఛానల్‌లో తప్పక చూడండి!"
+     "ఋష్యమూక పర్వతం దగ్గర రాముడిని చూసి ఒక వీరుడు ఎందుకు భయపడ్డాడు?",
+     "సీతాదేవిని వెతుకుతూ రాముడు, లక్ష్మణుడు కానల్లో ప్రయాణిస్తున్నారు.",
+     "చేతుల్లో ధనుస్సులు పట్టుకుని వారు ఋష్యమూక పర్వత అంచుకు చేరుకున్నారు.",
+     "కొండ పైనుంచి ఆ ఇద్దరు ధనుర్ధరులను చూసి సుగ్రీవుడు గడగడలాడిపోయాడు.",
+     "నన్ను అంతం చేయడానికే నా అన్న వాలి వీరిని పంపాడేమో!",
+     "వారి తేజస్సు, చేతుల్లోని ఆయుధాలు చూస్తుంటే నాకు చాలా భయంగా ఉంది.",
+     "హనుమా, నువ్వు రహస్యంగా వెళ్లి వారి నిజమైన ఉద్దేశం ఏంటో తెలుసుకో!",
+     "వాల్మీకి రామాయణం ప్రకారం సుగ్రీవుని ఆజ్ఞతో జ్ఞానియైన హనుమంతుడు బయలుదేరాడు.",
+     "హనుమంతుడు రాముడిని కలవడానికి ఎలాంటి రూపాన్ని ధరించాడో తెలుసా?",
+     "తర్వాతి భాగం కోసం ఇప్పుడే ఫాలో అవ్వండి!"
     ]
    }
   },
   "bible": {
-   "era_look": "Ancient Vedic India during the Treta Yuga in Panchavati forest, featuring dense green canopy along the glistening Godavari river, warm sun-dappled lighting, an earthy ochre palette, and a peaceful yet ominous atmosphere.",
+   "era_look": "Set in ancient Treta Yuga India around the craggy granite peaks and dense jungles of Rishyamuka near the Pampa river, featuring an autumn palette of warm bronze, gold, and emerald green under dramatic natural sunlight.",
    "characters": [
     {
      "id": "c1",
      "name": "Rama",
-     "role": "Prince of Ayodhya and avatar of virtue",
-     "age": "28",
+     "role": "Exiled Prince of Ayodhya searching for Sita",
+     "age": "25",
      "gender": "male",
-     "personality": "serene, righteous, dignified",
-     "voice": "calm, deep, resonant",
-     "look": "A 28-year-old warrior prince with dark sapphire skin, serene almond eyes, a high hair knot, wearing simple brown tree-bark valkala robes with rustic copper armlets."
+     "personality": "Serene, regal, compassionate, resolute",
+     "voice": "Deep, smooth, resonant",
+     "look": "A 25-year-old prince with soft blue-tinted skin, serene dark eyes, dark matted hair in an ascetic topknot, wearing a bark-yellow dhoti, gold bow, and rudraksha beads."
     },
     {
      "id": "c2",
-     "name": "Sita",
-     "role": "Princess of Mithila and wife of Rama",
-     "age": "24",
-     "gender": "female",
-     "personality": "graceful, devoted, tranquil",
-     "voice": "soft, sweet, melodic",
-     "look": "A 24-year-old princess with radiant warm ivory skin, expressive dark eyes, long braided black hair with forest blossoms, dressed in a saffron silk saree and silver neckband."
+     "name": "Lakshmana",
+     "role": "Devoted younger brother of Rama",
+     "age": "23",
+     "gender": "male",
+     "personality": "Fierce, protective, vigilant, loyal",
+     "voice": "Firm, energetic, crisp",
+     "look": "A 23-year-old prince with glowing fair skin, sharp intense dark eyes, dark hair in a warrior knot, wearing a crimson ascetic wrap, silver bow, and simple wooden beads."
     },
     {
      "id": "c3",
-     "name": "Lakshmana",
-     "role": "Loyal younger brother of Rama",
-     "age": "26",
+     "name": "Sugriva",
+     "role": "Exiled Vanara king hiding on Rishyamuka mountain",
+     "age": "30",
      "gender": "male",
-     "personality": "protective, dutiful, sharp",
-     "voice": "crisp, resolute, firm",
-     "look": "A 26-year-old warrior with fair golden skin, a sharp jawline, high topknot hair, dressed in earthen orange valkala robes with a leather quiver strap across his chest."
+     "personality": "Anxious, fearful, cautious, desperate",
+     "voice": "Tense, raspy, urgent",
+     "look": "A 30-year-old Vanara king with rich golden-brown fur, expressive amber eyes, wearing a simple red cloth waist wrap and ornate gold armlets."
     },
     {
      "id": "c4",
-     "name": "Surpanakha",
-     "role": "Demoness sister of Ravana disguised as a maiden",
+     "name": "Hanuman",
+     "role": "Wise and powerful Vanara minister",
      "age": "25",
-     "gender": "female",
-     "personality": "captivating, fickle, fierce",
-     "voice": "alluring turning raspy and harsh",
-     "look": "A 25-year-old woman with pale glowing skin, sharp striking facial features, dark glossy hair tied with lotus buds, wearing a vibrant crimson draped silk attire with golden waist chains."
+     "gender": "male",
+     "personality": "Wise, humble, eloquent, fiercely loyal",
+     "voice": "Melodious, polite, clear",
+     "look": "A 25-year-old Vanara scholar with shining golden fur, wide intelligent dark eyes, wearing a bright yellow dhoti, white sacred thread, and a gentle smile."
     }
    ]
   },
-  "portraits": {
-   "c1": "series/surpanakha-in-panchavati-12171717/char_c1.jpg",
-   "c2": "series/surpanakha-in-panchavati-12171717/char_c2.jpg",
-   "c3": "series/surpanakha-in-panchavati-12171717/char_c3.jpg"
-  }
+  "portraits": {}
  },
- "count": 24
+ "count": 25
 }

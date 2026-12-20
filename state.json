@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 87,
+ "next_id": 88,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -2002,6 +2002,30 @@
     "total": 3
    },
    "run_id": "50507923352"
+  },
+  "87": {
+   "status": "upload_pending",
+   "topic": "First Meeting of Rama and Hanuman",
+   "data": {
+    "title": "రాముడు - హనుమంతుడి తొలి కలయిక కథ | పార్ట్ 1/3",
+    "description": "త్రేతాయుగంలో కిష్కింధ సమీపంలోని రుష్యమూక పర్వతం వద్ద జరిగిన అద్భుత ఘట్టం.\nశ్రీరాముడు మరియు హనుమంతుడు మొదటిసారి ఎలా కలుసుకున్నారో తెలిపే పవిత్ర కథనం.\n\nపార్ట్ 1 / 3",
+    "tags": [
+     "Ramayana",
+     "Hanuman",
+     "Sri Rama",
+     "Telugu Stories",
+     "Kishkindha",
+     "Sugriva",
+     "రామాయణం",
+     "హనుమంతుడు"
+    ]
+   },
+   "series": {
+    "id": "first-meeting-of-rama-and-hanuman-12201622",
+    "part": 1,
+    "total": 3
+   },
+   "run_id": "50648886970"
   }
  }
 }
