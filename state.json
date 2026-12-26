@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 90,
+ "next_id": 91,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -2074,6 +2074,30 @@
     "total": 3
    },
    "run_id": "51824764640"
+  },
+  "90": {
+   "status": "upload_pending",
+   "topic": "Guha and Lord Rama Friendship",
+   "data": {
+    "title": "రాముడు మరియు గుహుడి పవిత్ర స్నేహం | పార్ట్ 1/2",
+    "description": "త్రేతాయుగంలో పవిత్ర గంగా నదీ తీరంలో శృంగిబేరపురం వద్ద జరిగిన అద్భుత ఘట్టం.\nబోయ రాజైన గుహుడి నిష్కల్మషమైన భక్తికి శ్రీరాముడు పరవశించిన వృత్తాంతం.\n\nపార్ట్ 1 / 2\n\nచిత్రాలు AI ద్వారా రూపొందించబడ్డాయి (AI-generated visuals).\nImages: Ganges river in Haridwar 02.jpg - Pinakpani (CC BY-SA 4.0), Wikimedia Commons; Shringi rishi smriti vatika.jpg - Aj.abhishek1998 (CC BY-SA 4.0), Wikimedia Commons",
+    "tags": [
+     "Ramayana",
+     "Sri Rama",
+     "Guhudu",
+     "Telugu Devotional",
+     "రామాయణం",
+     "శ్రీరాముడు",
+     "గుహుడి భక్తి",
+     "Telugu Stories"
+    ]
+   },
+   "series": {
+    "id": "guha-and-lord-rama-friendship-12261655",
+    "part": 1,
+    "total": 2
+   },
+   "run_id": "51978492185"
   }
  }
 }

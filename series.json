@@ -1,128 +1,96 @@
 {
  "active": {
-  "id": "first-meeting-of-rama-and-hanuman-12201622",
+  "id": "guha-and-lord-rama-friendship-12261655",
   "niche": "ramayana",
-  "topic": "First Meeting of Rama and Hanuman",
-  "title": "రాముడు - హనుమంతుడి తొలి కలయిక కథ",
-  "description": "త్రేతాయుగంలో కిష్కింధ సమీపంలోని రుష్యమూక పర్వతం వద్ద జరిగిన అద్భుత ఘట్టం.\nశ్రీరాముడు మరియు హనుమంతుడు మొదటిసారి ఎలా కలుసుకున్నారో తెలిపే పవిత్ర కథనం.",
+  "topic": "Guha and Lord Rama Friendship",
+  "title": "రాముడు మరియు గుహుడి పవిత్ర స్నేహం",
+  "description": "త్రేతాయుగంలో పవిత్ర గంగా నదీ తీరంలో శృంగిబేరపురం వద్ద జరిగిన అద్భుత ఘట్టం.\nబోయ రాజైన గుహుడి నిష్కల్మషమైన భక్తికి శ్రీరాముడు పరవశించిన వృత్తాంతం.",
   "tags": [
    "Ramayana",
-   "Hanuman",
    "Sri Rama",
-   "Telugu Stories",
-   "Kishkindha",
-   "Sugriva",
+   "Guhudu",
+   "Telugu Devotional",
    "రామాయణం",
-   "హనుమంతుడు"
+   "శ్రీరాముడు",
+   "గుహుడి భక్తి",
+   "Telugu Stories"
   ],
-  "total": 3,
-  "next_part": 4,
+  "total": 2,
+  "next_part": 2,
   "parts": [
    {
-    "title": "భయపడిన సుగ్రీవుడు",
-    "summary": "Rama and Lakshmana wander through the forests searching for Sita and reach the foot of Rishyamuka mountain. Sugriva spots the two powerful archers from the hilltop and panics, suspecting that his fierce brother Vali sent them to kill him. Terrified, Sugriva calls upon his wisest advisor Hanuman to approach the strangers in secret."
+    "title": "శృంగిబేరపురంలో శ్రీరాముడు",
+    "summary": "During their exile, Lord Rama, Sita, and Lakshmana reach Shringaverapura on the banks of the River Ganges. Hearing of Rama's arrival, Guha, the king of the Nishada tribe, rushes to meet him with immense love and offers his kingdom, delicious food, and royal comforts. Rama lovingly embraces Guha as a dear friend, but gently declines the feast, choosing to eat only water and wild roots to respect his exile vow. As night falls, Lakshmana and Guha guard Rama while he sleeps on grass. Dawn arrives, and Rama makes a request to Guha that leaves the tribal king heartbroken."
    },
    {
-    "title": "బ్రాహ్మణ రూపంలో హనుమంతుడు",
-    "summary": "Hanuman disguises himself as a humble young scholar and approaches Rama and Lakshmana with utmost humility. He praises their radiant divine appearance with flawless, poetic Sanskrit, asking about their purpose. Lord Rama is deeply moved by Hanuman's faultless grammar and eloquent tone, remarking to Lakshmana that this scholar must be a master of the Vedas."
-   },
-   {
-    "title": "అక్షయమైన మైత్రిబంధం",
-    "summary": "Hanuman reveals his true form as the minister of Sugriva and explains Sugriva's exile by Vali. Upon learning that Rama is searching for Sita, Hanuman joyfully promises to unite Rama and Sugriva in friendship. Hanuman carries Rama and Lakshmana on his shoulders to the summit, beginning the sacred alliance of the Ramayana."
+    "title": "ఐదవ సోదరుడు",
+    "summary": "Rama asks Guha to arrange a sturdy boat so they can cross the wide River Ganges to enter the deep forest of Dandakaranya. Guha, filled with sorrow at their parting, personally arranges a boat and rowed Rama, Sita, and Lakshmana across the sacred river. Upon reaching the opposite shore, Rama offers a jewel to Guha as fare, but Guha weeping refuses it, asking only for Rama's endless grace and protection. Rama embraces Guha tightly and declares him as his fifth brother, sealing an eternal bond of devotion and love in the epic Ramayana."
    }
   ],
   "made": {
    "1": {
     "lines": [
-     "ఋష్యమూక పర్వతం దగ్గర రాముడిని చూసి ఒక వీరుడు ఎందుకు భయపడ్డాడు?",
-     "సీతాదేవిని వెతుకుతూ రాముడు, లక్ష్మణుడు కానల్లో ప్రయాణిస్తున్నారు.",
-     "చేతుల్లో ధనుస్సులు పట్టుకుని వారు ఋష్యమూక పర్వత అంచుకు చేరుకున్నారు.",
-     "కొండ పైనుంచి ఆ ఇద్దరు ధనుర్ధరులను చూసి సుగ్రీవుడు గడగడలాడిపోయాడు.",
-     "నన్ను అంతం చేయడానికే నా అన్న వాలి వీరిని పంపాడేమో!",
-     "వారి తేజస్సు, చేతుల్లోని ఆయుధాలు చూస్తుంటే నాకు చాలా భయంగా ఉంది.",
-     "హనుమా, నువ్వు రహస్యంగా వెళ్లి వారి నిజమైన ఉద్దేశం ఏంటో తెలుసుకో!",
-     "వాల్మీకి రామాయణం ప్రకారం సుగ్రీవుని ఆజ్ఞతో జ్ఞానియైన హనుమంతుడు బయలుదేరాడు.",
-     "హనుమంతుడు రాముడిని కలవడానికి ఎలాంటి రూపాన్ని ధరించాడో తెలుసా?",
-     "తర్వాతి భాగం కోసం ఇప్పుడే ఫాలో అవ్వండి!"
-    ]
-   },
-   "2": {
-    "lines": [
-     "సుగ్రీవుడి ఆదేశంతో హనుమంతుడు ఆ ఇద్దరు వీరుల వైపు బయలుదేరాడు.",
-     "వాల్మీకి రామాయణం ప్రకారం హనుమంతుడు ఒక వినమ్రమైన బ్రాహ్మణ రూపం ధరించాడు.",
-     "రాజకళ ఉట్టిపడుతున్న ఓ పుణ్యమూర్తులారా, ఈ అడవిలోకి ఎందుకు వచ్చారు?",
-     "మీ తేజస్సు చూస్తుంటే దేవతల్లా ఉన్నారు, మీ పరిచయం ఏంటో చెబుతారా?",
-     "హనుమంతుడు మాట్లాడిన తీరు, ఆ స్పష్టమైన భాష రాముడిని ఆకట్టుకుంది.",
-     "లక్ష్మణా, ఈ సాధువు మాటల్లో ఒక్క వ్యాకరణ దోషం కూడా లేదు!",
-     "వేదాలన్నీ క్షుణ్ణంగా చదివిన మహా పండితుడు మాత్రమే ఇలా మాట్లాడగలడు.",
-     "రూపం బ్రాహ్మణుడిదే అయినా, ఆయన మాటల్లో అపారమైన జ్ఞానం కనిపించింది.",
-     "మరి హనుమంతుడు తన నిజ రూపాన్ని రాముడికి ఎలా చూపిస్తాడు?",
-     "తర్వాతి భాగం కోసం ఛానెల్‌ని ఇప్పుడే ఫాలో అవ్వండి!"
-    ]
-   },
-   "3": {
-    "lines": [
-     "రాముడి మాటలు విన్న హనుమంతుడు తన బ్రాహ్మణ రూపాన్ని వీడాడు.",
-     "ప్రభూ, నేను వానర వీరుడైన సుగ్రీవుడి మంత్రి హనుమంతుడిని.",
-     "అన్న వాలి భయంతో సుగ్రీవుడు ఈ ఋష్యమూక పర్వతంపై దాక్కున్నాడు.",
-     "రాముడు సీతాదేవి అపహరణ గురించి హనుమంతుడికి వివరంగా చెప్పాడు.",
-     "మీరు చింతించకండి, సుగ్రీవుడితో మైత్రి కుదిర్చి సీతమ్మ జాడ కనుగొంటాను!",
-     "శ్రీరాముడి పట్ల హనుమంతుడి గుండెల్లో అపారమైన భక్తి పొంగిపొర్లింది.",
-     "తన నిజరూపంలో వారిద్దరినీ భుజాలపై ఎక్కించుకుని పర్వతానికి తీసుకెళ్లాడు.",
-     "అలా రామాయణంలో పవిత్రమైన రామ-సుగ్రీవుల మైత్రికి పునాది పడింది.",
-     "సీతాన్వేషణలో ఈ మైత్రి ఎలాంటి మలుపులు తిరిగిందో తర్వాతి కథలో చూద్దాం!"
+     "రాజ్య భ్రష్టుడైన శ్రీరాముడికి ఒక బోయ రాజు ప్రాణ స్నేహితుడయ్యాడని మీకు తెలుసా?",
+     "వనవాసానికి బయలుదేరిన రాముడు, సీత, లక్ష్మణులు గంగా నదీ తీరంలోని శృంగిబేరపురం చేరుకున్నారు.",
+     "రాముడి రాక వినగానే నిషాధ రాజైన గుహుడు అత్యంత ప్రేమతో పరుగెత్తుకు వచ్చాడు.",
+     "ఓ రామా! నా రాజ్యం, నా సర్వస్వం నీదే, ఈ రాజభోగాలు స్వీకరించు.",
+     "మిత్రమా గుహుడా! నీ ప్రేమ చాలు, కానీ వనవాస నియమం ప్రకారం నీళ్ళు మాత్రమే తీసుకుంటాను.",
+     "రాముడు గుహుడిని గాఢంగా ఆలింగనం చేసుకుని తన ప్రియ మిత్రుడిగా స్వీకరించాడు.",
+     "ఆ రాత్రి రాముడు గడ్డిపై నిద్రిస్తుంటే, లక్ష్మణుడు, గుహుడు బాణాలు పట్టుకుని కాపలా కాసారు.",
+     "అయ్యో! సుకుమారుడైన రాముడు నేలపై పడుకోవడం చూస్తుంటే నా గుండె తరుక్కుపోతోంది.",
+     "తెల్లవారగానే రాముడు గుహుడిని ఒక విన్నపం కోరాడు.",
+     "ఆ మాట విని గుహుడు గుండె పగిలేలా ఎందుకు ఏడ్చాడు? Part 2 కోసం Follow అవ్వండి!"
     ]
    }
   },
   "bible": {
-   "era_look": "Set in ancient Treta Yuga India around the craggy granite peaks and dense jungles of Rishyamuka near the Pampa river, featuring an autumn palette of warm bronze, gold, and emerald green under dramatic natural sunlight.",
+   "era_look": "Ancient India Treta Yuga era along the misty shores of Shringaverapura on the River Ganges, featuring wild riverbank flora, earthen tribal settlements, rich warm golden sunlight and deep indigo night shadows, creating a sacred, emotional mood.",
    "characters": [
     {
      "id": "c1",
-     "name": "Rama",
-     "role": "Exiled Prince of Ayodhya searching for Sita",
+     "name": "Lord Rama",
+     "role": "Exiled prince of Ayodhya",
      "age": "25",
      "gender": "male",
-     "personality": "Serene, regal, compassionate, resolute",
-     "voice": "Deep, smooth, resonant",
-     "look": "A 25-year-old prince with soft blue-tinted skin, serene dark eyes, dark matted hair in an ascetic topknot, wearing a bark-yellow dhoti, gold bow, and rudraksha beads."
+     "personality": "serene, compassionate, righteous",
+     "voice": "deep, resonant, warm and reassuring",
+     "look": "25-year-old prince with serene facial structure, glowing warm brown skin, lotus-shaped eyes, long dark matted hair gathered in an ascetic forest topknot, dressed in muted orange-ochre tree-bark cloth with a sacred grass belt and simple wooden bead ornaments."
     },
     {
      "id": "c2",
+     "name": "Guha",
+     "role": "King of the Nishada tribe",
+     "age": "32",
+     "gender": "male",
+     "personality": "devoted, fierce, deeply emotional",
+     "voice": "warm, expressive, husky with deep feeling",
+     "look": "32-year-old tribal king with rugged muscular build, rich dark bronze skin, expressive tear-filled eyes, wild shoulder-length dark curls with a white bird feather woven in, wearing a deep maroon deer-skin waist wrap, copper armlets, and a tiger-claw bead necklace."
+    },
+    {
+     "id": "c3",
      "name": "Lakshmana",
      "role": "Devoted younger brother of Rama",
      "age": "23",
      "gender": "male",
-     "personality": "Fierce, protective, vigilant, loyal",
-     "voice": "Firm, energetic, crisp",
-     "look": "A 23-year-old prince with glowing fair skin, sharp intense dark eyes, dark hair in a warrior knot, wearing a crimson ascetic wrap, silver bow, and simple wooden beads."
-    },
-    {
-     "id": "c3",
-     "name": "Sugriva",
-     "role": "Exiled Vanara king hiding on Rishyamuka mountain",
-     "age": "30",
-     "gender": "male",
-     "personality": "Anxious, fearful, cautious, desperate",
-     "voice": "Tense, raspy, urgent",
-     "look": "A 30-year-old Vanara king with rich golden-brown fur, expressive amber eyes, wearing a simple red cloth waist wrap and ornate gold armlets."
+     "personality": "protective, loyal, vigilant",
+     "voice": "firm, clear, intense",
+     "look": "23-year-old warrior prince with sharp jawline, fair golden-tan skin, fierce dark eyes, black hair tied in an ascetic topknot, clad in light ochre bark cloth with a brown leather quiver strap and bow slung across his shoulder."
     },
     {
      "id": "c4",
-     "name": "Hanuman",
-     "role": "Wise and powerful Vanara minister",
-     "age": "25",
-     "gender": "male",
-     "personality": "Wise, humble, eloquent, fiercely loyal",
-     "voice": "Melodious, polite, clear",
-     "look": "A 25-year-old Vanara scholar with shining golden fur, wide intelligent dark eyes, wearing a bright yellow dhoti, white sacred thread, and a gentle smile."
+     "name": "Sita",
+     "role": "Wife of Lord Rama",
+     "age": "22",
+     "gender": "female",
+     "personality": "graceful, gentle, resilient",
+     "voice": "soft, melodic, calm",
+     "look": "22-year-old princess with oval face, warm dusky golden skin, large soulful dark eyes, long black hair braided neatly, wearing a simple earthy terracotta-brown woven cotton sari with a subtle border and wooden bangles."
     }
    ]
   },
   "portraits": {
-   "c1": "series/first-meeting-of-rama-and-hanuman-12201622/char_c1.jpg",
-   "c2": "series/first-meeting-of-rama-and-hanuman-12201622/char_c2.jpg"
+   "c1": "series/guha-and-lord-rama-friendship-12261655/char_c1.jpg"
   }
  },
- "count": 25
+ "count": 26
 }
