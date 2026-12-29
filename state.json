@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 93,
+ "next_id": 94,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -2146,6 +2146,30 @@
     "total": 3
    },
    "run_id": "52390626144"
+  },
+  "93": {
+   "status": "upload_pending",
+   "topic": "Kakasura Episode (Part 2)",
+   "data": {
+    "title": "కాకాసురుడి గర్వభంగం - శ్రీరాముని దయ | పార్ట్ 2/3",
+    "description": "చిత్రకూట పర్వత ప్రాంతంలో శ్రీరామ సీతాదేవుల ప్రశాంత జీవనం.\nకాకాసురుడి అపచారం మరియు శ్రీరాముని శరణాగత రక్షణ.\n\nపార్ట్ 2 / 3",
+    "tags": [
+     "Ramayana",
+     "Kakasura Story",
+     "Sri Rama",
+     "Sita Devi",
+     "Ramayana Stories Telugu",
+     "చిత్రకూటం",
+     "రామాయణ కథలు",
+     "Telugu Short Stories"
+    ]
+   },
+   "series": {
+    "id": "kakasura-episode-12282143",
+    "part": 2,
+    "total": 3
+   },
+   "run_id": "52591109779"
   }
  }
 }
