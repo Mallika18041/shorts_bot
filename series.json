@@ -1,119 +1,90 @@
 {
  "active": {
-  "id": "kakasura-episode-12282143",
+  "id": "bhagiratha-and-ganga-avatarana-12311858",
   "niche": "ramayana",
-  "topic": "Kakasura Episode",
-  "title": "కాకాసురుడి గర్వభంగం - శ్రీరాముని దయ",
-  "description": "చిత్రకూట పర్వత ప్రాంతంలో శ్రీరామ సీతాదేవుల ప్రశాంత జీవనం.\nకాకాసురుడి అపచారం మరియు శ్రీరాముని శరణాగత రక్షణ.",
+  "topic": "Bhagiratha and Ganga Avatarana",
+  "title": "భగీరథుని ఘోర తపస్సు - దివ్య గంగా అవతరణ",
+  "description": "త్రేతాయుగంలో విశ్వామిత్ర మహర్షి శ్రీరామునికి వినిపించిన పరమ పవిత్రమైన గాథ ఇది.\nతన పూర్వీకుల ఉద్ధరణ కోసం భగీరథుడు ఆకాశ గంగను భూమికి ఎలా రప్పించాడో తెలిపే పౌరాణిక ఘట్టం.",
   "tags": [
-   "Ramayana",
-   "Kakasura Story",
-   "Sri Rama",
-   "Sita Devi",
-   "Ramayana Stories Telugu",
-   "చిత్రకూటం",
-   "రామాయణ కథలు",
-   "Telugu Short Stories"
+   "Ganga Avatarana",
+   "Bhagiratha Tapas",
+   "Ramayana Stories",
+   "భగీరథుడు",
+   "గంగా అవతరణ",
+   "Lord Shiva",
+   "Telugu Devotional",
+   "Valmiki Ramayana"
   ],
   "total": 3,
-  "next_part": 4,
+  "next_part": 2,
   "parts": [
    {
-    "title": "చిత్రకూటంలో అపచారం",
-    "summary": "Rama and Sita are living peacefully in the forest of Chitrakoota. One afternoon, while Rama sleeps resting his head in Sita's lap, Indra's son Jayanta arrives in the form of a crow. Driven by arrogance, the crow repeatedly pecks at Sita, causing her to bleed. Sita bears the pain quietly so as not to wake Rama, but when a drop of blood falls on Rama, he opens his eyes and sees Sita injured, leaving Rama furious."
+    "title": "సగర పుత్రుల శాపం & భగీరథుని ప్రతీజ్ఞ",
+    "summary": "King Sagara performs an Ashwamedha Yajna, but the sacrificial horse goes missing. His sixty thousand sons search the entire earth and find the horse near Sage Kapila's ashram. Mistaking the peaceful sage for a thief, they disturb his deep meditation. Sage Kapila opens his eyes in intense anger, reducing all sixty thousand princes to ashes instantly. Generations later, prince Bhagiratha learns that his ancestors' souls can only attain salvation if the divine river Ganga flows over their ashes. Determined to liberate his forefathers, Bhagiratha leaves his royal comforts and begins an intense penance in the Himalayas to please Lord Brahma."
    },
    {
-    "title": "భయంకర బ్రహ్మాస్త్రం",
-    "summary": "Enraged by the attack on Sita, Rama pulls a single blade of Darbha grass, empowers it with the divine Brahmastra incantation, and releases it towards the crow. Terrified, Jayanta flies across the universe seeking refuge. He approaches Brahma, Shiva, and his father Indra, but everyone refuses to protect him from Lord Rama's divine weapon, leaving the crow completely helpless."
+    "title": "బ్రహ్మదేవుని వరం & శివుని ప్రార్థన",
+    "summary": "Pleased with Bhagiratha's unyielding penance, Lord Brahma appears and grants the boon to send Ganga down to Earth. However, Brahma warns Bhagiratha that Earth cannot withstand the tremendous, destructive force of Ganga falling directly from the heavens. Brahma reveals that only Lord Shiva possesses the supreme strength to break her torrential fall. Hearing this, Bhagiratha immediately undertakes another severe penance, standing on one leg and praying intensely to Lord Shiva. Moved by his selfless devotion, Lord Shiva agrees to receive the river on his head. As Ganga surges down from the skies with immense pride and thunderous force, Lord Shiva awaits her arrival."
    },
    {
-    "title": "శరణాగతి - క్షమాగుణం",
-    "summary": "Realizing there is no escape anywhere in the three worlds, Jayanta flies back to Chitrakoota and falls at Lord Rama's feet in absolute surrender. Rama, bound by his vow to protect anyone who surrenders, grants him life. Since a Brahmastra cannot be recalled without a target, Jayanta sacrifices his right eye, teaching the eternal lesson of Rama's power and supreme mercy."
+    "title": "పరమశివుని జటాజూటం & సగర పుత్రుల ముక్తి",
+    "summary": "Ganga plunges into Lord Shiva's matted hair with arrogance, but Shiva instantly traps her within his divine locks, completely subduing her pride. Upon Bhagiratha's humble prayers, Lord Shiva releases Ganga into seven gentle streams. Bhagiratha rides ahead on his chariot, leading Ganga across the land. On the way, Ganga purifies everything and eventually reaches the ash heap of the sixty thousand sons of King Sagara. As the holy waters touch their ashes, the souls of Bhagiratha's ancestors are instantly liberated and attain heaven, marking the legendary descent of Ganga."
    }
   ],
   "made": {
    "1": {
     "lines": [
-     "రాముడికి కోపం వస్తే ఈ ముల్లోకాలు కూడా తట్టుకోలేవు!",
-     "వనవాసంలో భాగంగా శ్రీరాముడు, సీతమ్మ చిత్రకూట అడవిలో ప్రశాంతంగా ఉన్నారు.",
-     "ఒక మధ్యాహ్నం సీతమ్మ ఒడిలో తలపెట్టుకుని రాముడు నిద్రపోతున్నాడు.",
-     "అప్పుడే ఇంద్రుని కుమారుడు జయంతుడు కాకి రూపంలో అక్కడికి వచ్చాడు.",
-     "గర్వంతో ఆ కాకి సీతమ్మపై పదే పదే తీవ్రంగా పొడిచింది.",
-     "స్వామి నిద్ర పాడుకాకూడదు, ఈ బాధను నేను ఓర్చుకోవాలి.",
-     "ఎంత రక్తం కారుతున్నా సరే, నేను అస్సలు కదలను.",
-     "సీతమ్మ గాయం నుండి ఒక రక్తబొట్టు రాముడిపై పడింది.",
-     "సీతా! నీకు ఈ గాయం చేసిన ఆ పాపి ఎవరు?",
-     "నా సీతను బాధపెట్టినవాడు నా కోపాగ్నిలో నాశనం కావాల్సిందే!",
-     "ఆగ్రహించిన రాముడు తర్వాత ఏమి చేశాడు? Part 2 కోసం Follow చేయండి!"
-    ]
-   },
-   "2": {
-    "lines": [
-     "సీతమ్మను గాయపరిచిన కాకిని చూసి శ్రీరాముడు తీవ్ర ఆగ్రహానికి లోనయ్యాడు.",
-     "వెంటనే నేలపై ఉన్న ఒక దర్భ గడ్డిపోచను రాముడు చేతిలోకి తీసుకున్నాడు.",
-     "నా సీతపై చెయ్యి వేసిన నిన్ను ఈ బ్రహ్మాస్త్రమే సంహరిస్తుంది!",
-     "ఆ దర్భపై బ్రహ్మాస్త్ర మంత్రాన్ని అభిమంత్రించి కాకిపైకి వదిలాడు.",
-     "అగ్నిజ్వాలలతో ఆ బ్రహ్మాస్త్రం కాకి రూపంలో ఉన్న జయంతుడిని తరిమింది.",
-     "అయ్యో! ఈ ఘోరమైన రామాస్త్రం నుండి నన్ను ఎవరైనా కాపాడండి!",
-     "భయంతో జయంతుడు బ్రహ్మదేవుడు, పరమశివుడు మరియు తండ్రి ఇంద్రుడి వద్దకు పరుగెత్తాడు.",
-     "శ్రీరాముడికి ఆగ్రహం తెప్పించిన నీకు ముల్లోకాలలో రక్షణ లేదు!",
-     "ముల్లోకాలలో ఏ దేవుడూ అతనికి ఆశ్రయం ఇవ్వడానికి ముందుకు రాలేదు.",
-     "దిక్కుతోచని ఆ కాకి చివరకు ఏమి చేసింది? తెలుసుకోవడానికి Part 3 Follow అవ్వండి!"
-    ]
-   },
-   "3": {
-    "lines": [
-     "ముల్లోకాలలో ఎక్కడా రక్షణ దొరకక ఆ కాకి తీవ్ర భయంతో వణికిపోయింది.",
-     "దిక్కులేక జయంతుడు మళ్లీ చిత్రకూటంలో శ్రీరాముడి పాదాల వద్ద పడిపోయాడు.",
-     "స్వామీ! అజ్ఞానంతో తప్పు చేశాను, ఈ ముల్లోకాలలో నాకు నువ్వే దిక్కు!",
-     "నీ పాదాల చెంత శరణు కోరుతున్నాను, నన్ను ప్రాణాలతో కాపాడు శ్రీరామా!",
-     "శరణన్న వారిని ప్రాణమిచ్చైనా కాపాడటం శ్రీరాముడి దివ్య ధర్మం.",
-     "జయంతా! నిన్ను క్షమించాను, కానీ సంధించిన బ్రహ్మాస్త్రం వ్యర్థం కాకూడదు!",
-     "నీ తప్పుకు ప్రాయశ్చిత్తంగా నీ కుడి కంటిని ఈ అస్త్రానికి సమర్పించు!",
-     "రాముడి ఆజ్ఞతో జయంతుడు తన కుడి కంటిని త్యాగం చేసి ప్రాణాలు దక్కించుకున్నాడు.",
-     "శ్రీరాముడి అపారమైన దయాగుణం మరియు అజేయ పరాక్రమానికి ఈ ఘట్టం నిదర్శనం.",
-     "ఇలాంటి మరిన్ని రామాయణ కథల కోసం మన ఛానెల్‌ని ఇప్పుడే సబ్‌స్క్రైబ్ చేసుకోండి!"
+     "60 వేల మంది రాజులు ఒకే ఒక్క చూపుతో బూడిదైపోయారు!",
+     "పూర్వం సగర చక్రవర్తి అశ్వమేధ యాగం చేసిన గుర్రం మాయమైపోయింది.",
+     "గుర్రాన్ని వెతుకుతూ సగరుని కుమారులు కపిల ముని ఆశ్రమానికి చేరారు.",
+     "తపస్సులో ఉన్న మునిని దొంగగా భావించి వారు అవమానించారు.",
+     "నా ధ్యానానికి భంగం కలిగించిన మీరు తక్షణమే బూడిదైపోతారు!",
+     "కపిల ముని ఉగ్ర రూపంతో వారంతా క్షణాల్లో బూడిదయ్యారు.",
+     "నా పితృదేవతల ఆత్మలకు శాంతి కలగాలంటే గంగ భూమికి రావాలి!",
+     "రాజ భోగాలు వదిలి హిమాలయాల్లో బ్రహ్మ కోసం తీవ్ర తపస్సు చేస్తాను.",
+     "భగీరథుని కఠోర తపస్సుకు మెచ్చి బ్రహ్మదేవుడు ప్రత్యక్షమయ్యాడు.",
+     "కానీ స్వర్గం నుండి దిగివచ్చే గంగను భూమి తట్టుకోగలదా? పార్ట్ 2 చూడండి!"
     ]
    }
   },
   "bible": {
-   "era_look": "Treta Yuga Vedic India, Chitrakoot forest hermitage, earthy green and warm golden lighting, serene yet cinematic mood with dramatic contrast.",
+   "era_look": "Vedic ancient India setting with majestic Himalayan mountains, rustic forest ashrams, rich golden-hour sunlight, warm earth tones, glowing embers, and a solemn mythological epic mood.",
    "characters": [
     {
      "id": "c1",
-     "name": "Lord Rama",
-     "role": "Prince of Ayodhya in exile",
-     "age": "25",
+     "name": "Bhagiratha",
+     "role": "Determined prince seeking salvation for his ancestors",
+     "age": "28",
      "gender": "male",
-     "personality": "Serene, compassionate, fiercely protective, regal",
-     "voice": "Deep, resonant, calm yet powerful",
-     "look": "A 25-year-old warrior prince with radiant dusky skin, lotus-shaped dark eyes, long black matted hair tied in an ascetic topknot, wearing simple saffron bark-cloth robes and rudraksha bead ornaments."
+     "personality": "devoted, resolute, humble, courageous",
+     "voice": "deep, resonant, and filled with solemn determination",
+     "look": "A 28-year-old prince with a sharp jawline, tan skin, intense expressive brown eyes, long dark hair tied back, wearing a simple saffron silk dhoti, rudraksha bead neckpiece, gold armlets, and a thin gold crown."
     },
     {
      "id": "c2",
-     "name": "Goddess Sita",
-     "role": "Princess of Mithila and wife of Rama",
-     "age": "22",
-     "gender": "female",
-     "personality": "Devoted, resilient, gentle, patient",
-     "voice": "Soft, melodic, emotional and firm",
-     "look": "A 22-year-old princess with warm golden skin, expressive dark almond eyes, long black hair braided with forest flowers, wearing a mustard-yellow cotton forest sari and carved wooden jewelry."
+     "name": "Sage Kapila",
+     "role": "Venerable sage whose meditation was disturbed",
+     "age": "60",
+     "gender": "male",
+     "personality": "ascetic, fiery, powerful, serene",
+     "voice": "booming, majestic, and stern",
+     "look": "A 60-year-old ascetic sage with a long grey beard, luminous golden-brown skin, deeply set glowing eyes, matted hair coiled high, wearing a dark brown bark-cloth wrap and wooden rudraksha garlands."
     },
     {
      "id": "c3",
-     "name": "Jayanta",
-     "role": "Indra's son disguised as Kakasura the crow",
-     "age": "300",
+     "name": "Lord Brahma",
+     "role": "Creator God granting boons",
+     "age": "50",
      "gender": "male",
-     "personality": "Arrogant, mischievous, proud",
-     "voice": "Sharp, raspy, taunting",
-     "look": "A large magical crow with glossy iridescent jet-black feathers, a razor-sharp dark beak, and fiery red glowing eyes."
+     "personality": "benevolent, divine, tranquil",
+     "voice": "soothing, soft, and cosmic",
+     "look": "A serene 50-year-old divine deity with four faces, radiant glowing golden skin, calm lotus eyes, flowing white beard, wearing an ornate white silk robes and glowing golden jewelry."
     }
    ]
   },
   "portraits": {
-   "c1": "series/kakasura-episode-12282143/char_c1.jpg"
+   "c1": "series/bhagiratha-and-ganga-avatarana-12311858/char_c1.jpg"
   }
  },
- "count": 27
+ "count": 28
 }
