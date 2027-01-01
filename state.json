@@ -1,6 +1,6 @@
 {
  "offset": 261282610,
- "next_id": 96,
+ "next_id": 97,
  "drafts": {
   "1": {
    "status": "uploaded",
@@ -2218,6 +2218,30 @@
     "total": 3
    },
    "run_id": "53020630548"
+  },
+  "96": {
+   "status": "upload_pending",
+   "topic": "Bhagiratha and Ganga Avatarana (Part 2)",
+   "data": {
+    "title": "భగీరథుని ఘోర తపస్సు - దివ్య గంగా అవతరణ | పార్ట్ 2/3",
+    "description": "త్రేతాయుగంలో విశ్వామిత్ర మహర్షి శ్రీరామునికి వినిపించిన పరమ పవిత్రమైన గాథ ఇది.\nతన పూర్వీకుల ఉద్ధరణ కోసం భగీరథుడు ఆకాశ గంగను భూమికి ఎలా రప్పించాడో తెలిపే పౌరాణిక ఘట్టం.\n\nపార్ట్ 2 / 3\n\nచిత్రాలు AI ద్వారా రూపొందించబడ్డాయి (AI-generated visuals).\nImages: Ganges River 2.jpg - Ravi Ranjan 04 (CC BY-SA 4.0), Wikimedia Commons",
+    "tags": [
+     "Ganga Avatarana",
+     "Bhagiratha Tapas",
+     "Ramayana Stories",
+     "భగీరథుడు",
+     "గంగా అవతరణ",
+     "Lord Shiva",
+     "Telugu Devotional",
+     "Valmiki Ramayana"
+    ]
+   },
+   "series": {
+    "id": "bhagiratha-and-ganga-avatarana-12311858",
+    "part": 2,
+    "total": 3
+   },
+   "run_id": "53184083948"
   }
  }
 }
